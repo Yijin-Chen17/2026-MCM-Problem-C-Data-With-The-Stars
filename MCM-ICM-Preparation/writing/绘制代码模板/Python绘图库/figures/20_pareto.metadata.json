@@ -1,0 +1,183 @@
+{
+  "library_version": "2.0.0",
+  "created_utc": "2026-11-14T14:34:31.443803+00:00",
+  "config_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/configs/20_pareto.json",
+  "data_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/data/pareto.csv",
+  "data_sha256": "967d7ec42a7e137491b9bcf043fcdcbe90007c13e2d2059720e3981ce63d7fbd",
+  "sheet": "pareto",
+  "rows_read": 60,
+  "rows_excluded": 0,
+  "available_columns": [
+    "Cost",
+    "Emission"
+  ],
+  "resolved_fonts": [
+    "Times New Roman",
+    "DejaVu Serif"
+  ],
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "openpyxl": "3.1.5",
+    "networkx": "3.7"
+  },
+  "config": {
+    "kind": "pareto",
+    "input": "../data/pareto.csv",
+    "sheet": "pareto",
+    "columns": {
+      "x": "Cost",
+      "y": "Emission"
+    },
+    "options": {
+      "minimize": [
+        true,
+        true
+      ]
+    },
+    "labels": {
+      "x": "Cost (unit)",
+      "y": "Emission (unit)"
+    },
+    "output": "../figures/20_pareto",
+    "display": {
+      "axes": {
+        "x": {
+          "label_size": 12,
+          "label_pad": 4,
+          "tick_size": 12,
+          "tick_pad": 3.5,
+          "rotation": 0,
+          "limits": null,
+          "ticks": null,
+          "margin": null,
+          "step": null,
+          "format": null,
+          "scientific": null
+        },
+        "y": {
+          "label_size": 12,
+          "label_pad": 4,
+          "tick_size": 12,
+          "tick_pad": 3.5,
+          "rotation": 0,
+          "limits": null,
+          "ticks": null,
+          "margin": null,
+          "step": null,
+          "format": null,
+          "scientific": null
+        },
+        "spines": {
+          "left": true,
+          "bottom": true,
+          "top": false,
+          "right": false,
+          "width": 0.8
+        }
+      },
+      "grid": {
+        "horizontal": {
+          "enabled": true,
+          "color": "#DDDDDD",
+          "alpha": 0.7,
+          "linestyle": "-",
+          "linewidth": 0.5
+        },
+        "vertical": {
+          "enabled": false,
+          "color": "#DDDDDD",
+          "alpha": 0.7,
+          "linestyle": "-",
+          "linewidth": 0.5
+        },
+        "minor": {
+          "enabled": false,
+          "color": "#DDDDDD",
+          "alpha": 0.7,
+          "linestyle": "-",
+          "linewidth": 0.5
+        }
+      },
+      "reference_lines": {
+        "horizontal": [],
+        "vertical": []
+      },
+      "legend": {
+        "enabled": true,
+        "title": "",
+        "position": "outside_top",
+        "columns": 1,
+        "font_size": 12,
+        "label_spacing": 0.5,
+        "column_spacing": 2,
+        "handletextpad": 0.8,
+        "border": false,
+        "pad": 0.3,
+        "frame_alpha": 1.0
+      },
+      "colors": [
+        "#0072B2",
+        "#D55E00",
+        "#009E73",
+        "#CC79A7",
+        "#E69F00",
+        "#56B4E9",
+        "#332288",
+        "#666666"
+      ],
+      "points": {
+        "area": 23,
+        "marker": "o",
+        "alpha": 0.8,
+        "edgecolor": "white",
+        "edgewidth": 0.35
+      },
+      "annotations": {
+        "enabled": false,
+        "font_size": 12,
+        "color": "#222222",
+        "offset": [
+          0,
+          4
+        ],
+        "ids": []
+      },
+      "pareto": {
+        "highlight": true,
+        "front_color": "#D55E00",
+        "front_area": 43.0,
+        "front_linewidth": 1.4,
+        "connect_front": false
+      }
+    },
+    "style": {
+      "width_cm": 16,
+      "height_cm": 10,
+      "font_size": 12,
+      "font_family": [
+        "Times New Roman",
+        "DejaVu Serif"
+      ],
+      "dpi": 300,
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "background": "white",
+      "transparent": false,
+      "title_enabled": false,
+      "title_size": 12
+    }
+  },
+  "outputs": [
+    "20_pareto.pdf",
+    "20_pareto.svg",
+    "20_pareto.png"
+  ],
+  "note": "示例数据为模拟数据。替换后请自行在图注记录真实数据来源及区间含义。"
+}

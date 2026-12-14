@@ -1,0 +1,76 @@
+{
+  "kind": "convergence",
+  "input": "../data/convergence.csv",
+  "sheet": "convergence",
+  "columns": {
+    "x": "Iteration",
+    "ys": [
+      "Algorithm_A",
+      "Algorithm_B"
+    ]
+  },
+  "options": {
+    "series_labels": [
+      "Algorithm A",
+      "Algorithm B"
+    ]
+  },
+  "labels": {
+    "x": "Iteration",
+    "y": "Objective value"
+  },
+  "output": "../figures/21_convergence",
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": true
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "reference_lines": {
+      "horizontal": [],
+      "vertical": []
+    },
+    "legend": {
+      "enabled": true,
+      "position": "outside_top",
+      "columns": 2
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "line": {
+      "enabled": true,
+      "linewidth": 1.2,
+      "linestyle": "-",
+      "alpha": 1.0
+    },
+    "markers": {
+      "enabled": false,
+      "marker": "o",
+      "size": 5,
+      "edgecolor": "none",
+      "edgewidth": 0.0,
+      "every": 1
+    },
+    "series": {
+      "Algorithm_A": {
+        "linestyle": "-",
+        "marker": "o"
+      },
+      "Algorithm_B": {
+        "linestyle": "--",
+        "marker": "s"
+      }
+    }
+  }
+}

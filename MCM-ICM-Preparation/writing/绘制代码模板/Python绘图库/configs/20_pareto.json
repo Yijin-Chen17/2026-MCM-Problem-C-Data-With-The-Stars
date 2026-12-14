@@ -1,0 +1,66 @@
+{
+  "kind": "pareto",
+  "input": "../data/pareto.csv",
+  "sheet": "pareto",
+  "columns": {
+    "x": "Cost",
+    "y": "Emission"
+  },
+  "options": {
+    "minimize": [
+      true,
+      true
+    ]
+  },
+  "labels": {
+    "x": "Cost (unit)",
+    "y": "Emission (unit)"
+  },
+  "output": "../figures/20_pareto",
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": true
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "reference_lines": {
+      "horizontal": [],
+      "vertical": []
+    },
+    "legend": {
+      "enabled": true,
+      "position": "outside_top",
+      "columns": 1
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "points": {
+      "area": 23,
+      "marker": "o",
+      "alpha": 0.8,
+      "edgecolor": "white",
+      "edgewidth": 0.35
+    },
+    "annotations": {
+      "enabled": false
+    },
+    "pareto": {
+      "highlight": true,
+      "front_color": "#D55E00",
+      "front_area": 43.0,
+      "front_linewidth": 1.4,
+      "connect_front": false
+    }
+  }
+}

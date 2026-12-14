@@ -1,0 +1,58 @@
+{
+  "kind": "box",
+  "input": "../data/samples.csv",
+  "sheet": "samples",
+  "columns": {
+    "group": "Group",
+    "value": "Value"
+  },
+  "options": {},
+  "labels": {
+    "x": "Group",
+    "y": "Error (unit)"
+  },
+  "output": "../figures/09_box",
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": true
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "reference_lines": {
+      "horizontal": []
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "sample_points": {
+      "enabled": true,
+      "area": 9.0,
+      "alpha": 0.55,
+      "jitter": 0.08,
+      "seed": 2026,
+      "marker": "o"
+    },
+    "box": {
+      "width": 0.48,
+      "alpha": 0.28,
+      "edgecolor": "#333333",
+      "linewidth": 0.9,
+      "median_color": "#333333",
+      "median_width": 1.3,
+      "whisker_color": "#333333",
+      "whisker_width": 0.9,
+      "cap_color": "#333333",
+      "cap_width": 0.9
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "surface",
+  "input": "../data/grid.csv",
+  "sheet": "grid",
+  "columns": {
+    "x": "X",
+    "y": "Y",
+    "z": "Z"
+  },
+  "options": {
+    "z_label": "Objective value"
+  },
+  "labels": {
+    "x": "Parameter x",
+    "y": "Parameter y"
+  },
+  "output": "../figures/23_surface",
+  "style": {
+    "height_cm": 12
+  },
+  "display": {
+    "colorbar": {
+      "enabled": true,
+      "label": "Objective value",
+      "orientation": "vertical",
+      "position": "right"
+    },
+    "colormap": {
+      "name": "viridis",
+      "reverse": false,
+      "limits": null
+    },
+    "surface": {
+      "elev": 28.0,
+      "azim": -55.0,
+      "alpha": 1.0,
+      "edges": false,
+      "edgecolor": "#555555",
+      "edgewidth": 0.4,
+      "grid": true,
+      "pane_color": "#F2F2F2"
+    }
+  }
+}

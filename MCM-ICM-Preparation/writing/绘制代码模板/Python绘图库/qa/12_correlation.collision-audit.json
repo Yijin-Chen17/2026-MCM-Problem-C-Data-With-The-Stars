@@ -1,0 +1,24 @@
+{
+  "pdf": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/figures/12_correlation.pdf",
+  "auditable": true,
+  "verdict": "PASS",
+  "page_count": 1,
+  "visible_text_box_count": 34,
+  "text_trace_count": 34,
+  "stroke_path_count": 36,
+  "filled_region_count": 36,
+  "image_region_count": 1,
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 16,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [],
+  "source_sha256": "10cf96f7d20d7742dd05672a0d5966b52cd68751d0797f635061f914ce08e507"
+}

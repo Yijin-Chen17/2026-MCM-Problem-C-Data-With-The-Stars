@@ -1,0 +1,48 @@
+{
+  "kind": "qq",
+  "input": "../data/predictions.csv",
+  "sheet": "predictions",
+  "columns": {
+    "value": "Residual"
+  },
+  "options": {},
+  "labels": {
+    "x": "Theoretical normal quantile",
+    "y": "Ordered residual (unit)"
+  },
+  "output": "../figures/16_qq",
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": false
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "normal_line": {
+      "enabled": true,
+      "color": "#555555",
+      "linestyle": "--",
+      "linewidth": 1.1,
+      "label": "Normal reference"
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "points": {
+      "area": 23,
+      "marker": "o",
+      "alpha": 0.8,
+      "edgecolor": "white",
+      "edgewidth": 0.35
+    }
+  }
+}

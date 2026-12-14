@@ -1,0 +1,57 @@
+{
+  "kind": "ecdf",
+  "input": "../data/samples.csv",
+  "sheet": "samples",
+  "columns": {
+    "value": "Value",
+    "group": "Group"
+  },
+  "options": {},
+  "labels": {
+    "x": "Error (unit)",
+    "y": "Cumulative probability"
+  },
+  "output": "../figures/17_ecdf",
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": true
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "reference_lines": {
+      "vertical": []
+    },
+    "legend": {
+      "enabled": true,
+      "position": "outside_top",
+      "columns": 1
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "line": {
+      "enabled": true,
+      "linewidth": 1.2,
+      "linestyle": "-",
+      "alpha": 1.0
+    },
+    "markers": {
+      "enabled": false,
+      "marker": "o",
+      "size": 5,
+      "edgecolor": "none",
+      "edgewidth": 0.0,
+      "every": 1
+    }
+  }
+}

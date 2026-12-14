@@ -1,0 +1,55 @@
+{
+  "kind": "contour",
+  "input": "../data/grid.csv",
+  "sheet": "grid",
+  "columns": {
+    "x": "X",
+    "y": "Y",
+    "z": "Z"
+  },
+  "options": {
+    "levels": 12,
+    "z_label": "Objective value"
+  },
+  "labels": {
+    "x": "Parameter x",
+    "y": "Parameter y"
+  },
+  "output": "../figures/22_contour",
+  "style": {
+    "height_cm": 12
+  },
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": false
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "reference_lines": {
+      "horizontal": [],
+      "vertical": []
+    },
+    "colorbar": {
+      "enabled": true,
+      "label": "Objective value",
+      "orientation": "vertical",
+      "position": "right"
+    },
+    "colormap": {
+      "name": "viridis",
+      "reverse": false,
+      "limits": null
+    },
+    "contour": {
+      "filled": true,
+      "lines": false,
+      "line_color": "auto",
+      "line_width": 0.8,
+      "labels": false,
+      "label_format": ".1f"
+    }
+  }
+}

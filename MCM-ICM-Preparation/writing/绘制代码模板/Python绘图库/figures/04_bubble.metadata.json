@@ -1,0 +1,188 @@
+{
+  "library_version": "2.0.0",
+  "created_utc": "2026-11-14T14:34:29.642807+00:00",
+  "config_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/configs/04_bubble.json",
+  "data_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/data/bubble.csv",
+  "data_sha256": "e08a1ee009bb00c9d0a3d255fb571986c68da020f333d5269e25fcf2ea278abc",
+  "sheet": "bubble",
+  "rows_read": 24,
+  "rows_excluded": 0,
+  "available_columns": [
+    "Income",
+    "Access",
+    "Population",
+    "Intensity"
+  ],
+  "resolved_fonts": [
+    "Times New Roman",
+    "DejaVu Serif"
+  ],
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "openpyxl": "3.1.5",
+    "networkx": "3.7"
+  },
+  "config": {
+    "kind": "bubble",
+    "input": "../data/bubble.csv",
+    "sheet": "bubble",
+    "columns": {
+      "x": "Income",
+      "y": "Access",
+      "size": "Population",
+      "color": "Intensity"
+    },
+    "options": {},
+    "labels": {
+      "x": "Income (thousand USD)",
+      "y": "Access (%)"
+    },
+    "output": "../figures/04_bubble",
+    "style": {
+      "width_cm": 16,
+      "height_cm": 12,
+      "font_size": 12,
+      "font_family": [
+        "Times New Roman",
+        "DejaVu Serif"
+      ],
+      "dpi": 300,
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "background": "white",
+      "transparent": false,
+      "title_enabled": false,
+      "title_size": 12
+    },
+    "display": {
+      "axes": {
+        "x": {
+          "label_size": 12,
+          "label_pad": 4,
+          "tick_size": 12,
+          "tick_pad": 3.5,
+          "rotation": 0,
+          "limits": null,
+          "ticks": null,
+          "margin": null,
+          "step": null,
+          "format": null,
+          "scientific": null
+        },
+        "y": {
+          "label_size": 12,
+          "label_pad": 4,
+          "tick_size": 12,
+          "tick_pad": 3.5,
+          "rotation": 0,
+          "limits": null,
+          "ticks": null,
+          "margin": null,
+          "step": null,
+          "format": null,
+          "scientific": null
+        },
+        "spines": {
+          "left": true,
+          "bottom": true,
+          "top": false,
+          "right": false,
+          "width": 0.8
+        },
+        "equal": false
+      },
+      "grid": {
+        "horizontal": {
+          "enabled": false,
+          "color": "#DDDDDD",
+          "alpha": 0.7,
+          "linestyle": "-",
+          "linewidth": 0.5
+        },
+        "vertical": {
+          "enabled": false,
+          "color": "#DDDDDD",
+          "alpha": 0.7,
+          "linestyle": "-",
+          "linewidth": 0.5
+        },
+        "minor": {
+          "enabled": false,
+          "color": "#DDDDDD",
+          "alpha": 0.7,
+          "linestyle": "-",
+          "linewidth": 0.5
+        }
+      },
+      "reference_lines": {
+        "horizontal": [],
+        "vertical": []
+      },
+      "identity_line": {
+        "enabled": false,
+        "color": "#555555",
+        "linestyle": "--",
+        "linewidth": 1.1,
+        "label": "Equal values"
+      },
+      "colorbar": {
+        "enabled": true,
+        "label": "Intensity",
+        "orientation": "vertical",
+        "position": "right",
+        "shrink": 1.0,
+        "fraction": 0.05,
+        "pad": 0.03,
+        "ticks": null,
+        "format": null,
+        "font_size": 12
+      },
+      "colormap": {
+        "name": "viridis",
+        "reverse": false,
+        "limits": null
+      },
+      "points": {
+        "marker": "o",
+        "alpha": 0.8,
+        "edgecolor": "white",
+        "edgewidth": 0.35
+      },
+      "annotations": {
+        "enabled": false,
+        "font_size": 12,
+        "color": "#222222",
+        "offset": [
+          0,
+          4
+        ],
+        "ids": []
+      },
+      "bubble": {
+        "max_area": 300.0
+      },
+      "size_legend": {
+        "enabled": true,
+        "title": "Population (thousand)",
+        "values": null,
+        "format": ".3g",
+        "position": "outside_top",
+        "font_size": 12,
+        "pad": 0.3
+      }
+    }
+  },
+  "outputs": [
+    "04_bubble.pdf",
+    "04_bubble.svg",
+    "04_bubble.png"
+  ],
+  "note": "示例数据为模拟数据。替换后请自行在图注记录真实数据来源及区间含义。"
+}

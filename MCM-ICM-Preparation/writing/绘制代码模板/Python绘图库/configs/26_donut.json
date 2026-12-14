@@ -1,0 +1,45 @@
+{
+  "kind": "donut",
+  "input": "../data/shares.csv",
+  "sheet": "shares",
+  "columns": {
+    "category": "Category",
+    "value": "Value"
+  },
+  "options": {},
+  "labels": {},
+  "output": "../figures/26_donut",
+  "style": {
+    "height_cm": 12
+  },
+  "display": {
+    "legend": {
+      "enabled": true,
+      "position": "outside_right",
+      "columns": 1
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "donut": {
+      "width": 0.42,
+      "startangle": 90.0,
+      "clockwise": true,
+      "edgecolor": "white",
+      "edgewidth": 1.0,
+      "center": true,
+      "center_label": "Total",
+      "total": true,
+      "percent": false,
+      "percent_format": ".1%",
+      "percent_distance": 0.8
+    }
+  }
+}

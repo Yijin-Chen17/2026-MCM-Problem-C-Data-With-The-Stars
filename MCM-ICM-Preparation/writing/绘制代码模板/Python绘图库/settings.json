@@ -1,0 +1,12 @@
+{
+  "width_cm": 16,
+  "height_cm": 10,
+  "font_size": 12,
+  "font_family": ["Times New Roman", "DejaVu Serif"],
+  "dpi": 300,
+  "formats": ["pdf", "svg", "png"],
+  "background": "white",
+  "transparent": false,
+  "title_enabled": false,
+  "title_size": 12
+}

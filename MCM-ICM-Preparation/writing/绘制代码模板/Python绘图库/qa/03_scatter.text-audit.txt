@@ -1,0 +1,8 @@
+Nature Figure PDF Text Audit
+pdf: /Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/figures/03_scatter.pdf
+minimum required: 5 pt
+minimum found: 12 pt
+text runs: 1
+below minimum: 0
+verdict: PASS
+note: content-stream scanning does not replace final-size visual inspection or account for every PDF transform (e.g. Form XObject matrices)

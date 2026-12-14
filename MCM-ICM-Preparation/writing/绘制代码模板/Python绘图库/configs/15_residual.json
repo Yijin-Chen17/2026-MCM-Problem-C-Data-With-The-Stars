@@ -1,0 +1,55 @@
+{
+  "kind": "residual",
+  "input": "../data/predictions.csv",
+  "sheet": "predictions",
+  "columns": {
+    "predicted": "Predicted",
+    "residual": "Residual"
+  },
+  "options": {
+    "residual_definition": "predicted - actual"
+  },
+  "labels": {
+    "x": "Predicted (unit)",
+    "y": "Residual (unit)"
+  },
+  "output": "../figures/15_residual",
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": false
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "reference_lines": {
+      "horizontal": [],
+      "vertical": []
+    },
+    "zero_line": {
+      "enabled": true,
+      "color": "#555555",
+      "linestyle": "--",
+      "linewidth": 1.1,
+      "label": "Zero residual"
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "points": {
+      "area": 25,
+      "marker": "o",
+      "alpha": 0.8,
+      "edgecolor": "white",
+      "edgewidth": 0.35
+    }
+  }
+}

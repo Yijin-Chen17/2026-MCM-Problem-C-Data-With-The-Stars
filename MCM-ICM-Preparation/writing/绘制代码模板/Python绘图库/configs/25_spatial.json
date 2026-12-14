@@ -1,0 +1,54 @@
+{
+  "kind": "spatial",
+  "input": "../data/spatial.csv",
+  "sheet": "spatial",
+  "columns": {
+    "x": "East_km",
+    "y": "North_km",
+    "value": "Demand"
+  },
+  "options": {},
+  "labels": {
+    "x": "Easting (km)",
+    "y": "Northing (km)"
+  },
+  "output": "../figures/25_spatial",
+  "style": {
+    "height_cm": 12
+  },
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": false
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "reference_lines": {
+      "horizontal": [],
+      "vertical": []
+    },
+    "colorbar": {
+      "enabled": true,
+      "label": "Demand (unit)",
+      "orientation": "vertical",
+      "position": "right"
+    },
+    "colormap": {
+      "name": "viridis",
+      "reverse": false,
+      "limits": null
+    },
+    "points": {
+      "area": 40,
+      "marker": "o",
+      "alpha": 0.8,
+      "edgecolor": "white",
+      "edgewidth": 0.35
+    },
+    "annotations": {
+      "enabled": false
+    }
+  }
+}

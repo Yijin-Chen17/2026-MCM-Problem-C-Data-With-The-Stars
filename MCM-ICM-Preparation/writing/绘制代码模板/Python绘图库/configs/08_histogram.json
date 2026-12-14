@@ -1,0 +1,51 @@
+{
+  "kind": "histogram",
+  "input": "../data/samples.csv",
+  "sheet": "samples",
+  "columns": {
+    "value": "Value",
+    "group": "Group"
+  },
+  "options": {
+    "bins": 12
+  },
+  "labels": {
+    "x": "Error (unit)",
+    "y": "Count"
+  },
+  "output": "../figures/08_histogram",
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": true
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "reference_lines": {
+      "vertical": []
+    },
+    "legend": {
+      "enabled": true,
+      "position": "outside_top",
+      "columns": 1
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "histogram": {
+      "style": "filled",
+      "alpha": 0.65,
+      "edgecolor": "auto",
+      "linewidth": 0.5
+    }
+  }
+}

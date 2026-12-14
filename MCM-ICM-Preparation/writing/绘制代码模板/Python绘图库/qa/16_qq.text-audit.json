@@ -1,0 +1,11 @@
+{
+  "auditable": true,
+  "minimum_required_pt": 5.0,
+  "minimum_found_pt": 12.0,
+  "text_run_count": 1,
+  "below_minimum_count": 0,
+  "below_minimum": [],
+  "warnings": [],
+  "pdf": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/figures/16_qq.pdf",
+  "source_sha256": "948e3871629f6bf49a11b8d449df56364e984e65a7ae63f23d154eb73e1e60b4"
+}

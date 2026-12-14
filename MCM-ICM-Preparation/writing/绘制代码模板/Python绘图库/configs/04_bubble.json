@@ -1,0 +1,72 @@
+{
+  "kind": "bubble",
+  "input": "../data/bubble.csv",
+  "sheet": "bubble",
+  "columns": {
+    "x": "Income",
+    "y": "Access",
+    "size": "Population",
+    "color": "Intensity"
+  },
+  "options": {},
+  "labels": {
+    "x": "Income (thousand USD)",
+    "y": "Access (%)"
+  },
+  "output": "../figures/04_bubble",
+  "style": {
+    "height_cm": 12
+  },
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": false
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "reference_lines": {
+      "horizontal": [],
+      "vertical": []
+    },
+    "identity_line": {
+      "enabled": false,
+      "color": "#555555",
+      "linestyle": "--",
+      "linewidth": 1.1,
+      "label": "Equal values"
+    },
+    "colorbar": {
+      "enabled": true,
+      "label": "Intensity",
+      "orientation": "vertical",
+      "position": "right"
+    },
+    "colormap": {
+      "name": "viridis",
+      "reverse": false,
+      "limits": null
+    },
+    "points": {
+      "marker": "o",
+      "alpha": 0.8,
+      "edgecolor": "white",
+      "edgewidth": 0.35
+    },
+    "annotations": {
+      "enabled": false
+    },
+    "bubble": {
+      "max_area": 300.0
+    },
+    "size_legend": {
+      "enabled": true,
+      "title": "Population (thousand)",
+      "values": null,
+      "format": ".3g",
+      "position": "outside_top",
+      "pad": 0.3
+    }
+  }
+}

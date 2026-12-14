@@ -1,0 +1,24 @@
+{
+  "pdf": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/figures/11_heatmap.pdf",
+  "auditable": true,
+  "verdict": "PASS",
+  "page_count": 1,
+  "visible_text_box_count": 32,
+  "text_trace_count": 32,
+  "stroke_path_count": 32,
+  "filled_region_count": 32,
+  "image_region_count": 1,
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 15,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [],
+  "source_sha256": "89d2b6c376e7c76af50871c9f5e53cf3aa9445bb954f6aab8cd092c9ea94dfaa"
+}

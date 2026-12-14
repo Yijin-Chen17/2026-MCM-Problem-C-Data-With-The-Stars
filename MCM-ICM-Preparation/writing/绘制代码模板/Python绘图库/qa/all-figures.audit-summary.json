@@ -1,0 +1,536 @@
+[
+  {
+    "figure": "01_line.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "c7d03354641226a28acf41fa0de83d054b0a4ee66217f190478f029ed184775a",
+    "findings": []
+  },
+  {
+    "figure": "02_band.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "83d8742a689e085f62e16922246e63c6716e11d9958a2c356aba0d4a89aea11c",
+    "findings": []
+  },
+  {
+    "figure": "03_scatter.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "3c42cd4976da0c7052cdfc5f05109bdcf4cc7b4cc711ed82f12adb61667b079c",
+    "findings": []
+  },
+  {
+    "figure": "04_bubble.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "d85576ac7c1f53f342057b320a85f43e7f82334f49cc8e35f561be10e4b2a066",
+    "findings": []
+  },
+  {
+    "figure": "05_bar.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "2d812ed667ec34835a747b893050b8d7753cbc252d78979f92b92cccdfc6717d",
+    "findings": []
+  },
+  {
+    "figure": "06_grouped_bar.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "FIX BEFORE DELIVERY",
+    "fail": 3,
+    "warn": 3,
+    "contained_fill_overlays": 3,
+    "contained_image_overlays": 0,
+    "sha256": "b1accb72c6296bbefaa504b193b447287dacc5eca69802d0a5ea4aa4ae9b16c2",
+    "findings": [
+      {
+        "severity": "FAIL",
+        "kind": "text-stroke",
+        "page": 1,
+        "message": "Text is crossed by 1 stroked path(s)",
+        "text": "Model A",
+        "text_bbox": [
+          142.43063354492188,
+          6.5485310554504395,
+          184.77044677734375,
+          18.54853057861328
+        ],
+        "other_text": null,
+        "other_bbox": [
+          108.0,
+          -36.0,
+          252.0,
+          36.0
+        ],
+        "object_count": 1,
+        "object_indexes": [
+          60
+        ]
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-stroke",
+        "page": 1,
+        "message": "Text is crossed by 1 stroked path(s)",
+        "text": "Model B",
+        "text_bbox": [
+          242.3743896484375,
+          6.5485310554504395,
+          284.7083435058594,
+          18.54853057861328
+        ],
+        "other_text": null,
+        "other_bbox": [
+          180.0,
+          -36.0,
+          324.0,
+          36.0
+        ],
+        "object_count": 1,
+        "object_indexes": [
+          62
+        ]
+      },
+      {
+        "severity": "FAIL",
+        "kind": "text-stroke",
+        "page": 1,
+        "message": "Text is crossed by 1 stroked path(s)",
+        "text": "Model C",
+        "text_bbox": [
+          342.3025207519531,
+          6.5485310554504395,
+          384.636474609375,
+          18.54853057861328
+        ],
+        "other_text": null,
+        "other_bbox": [
+          287.3999938964844,
+          -0.5999984741210938,
+          360.6000061035156,
+          72.5999984741211
+        ],
+        "object_count": 1,
+        "object_indexes": [
+          65
+        ]
+      },
+      {
+        "severity": "WARN",
+        "kind": "text-fill-edge",
+        "page": 1,
+        "message": "Text partially overlaps the edge of 2 filled region(s)",
+        "text": "Model A",
+        "text_bbox": [
+          142.43063354492188,
+          6.5485310554504395,
+          184.77044677734375,
+          18.54853057861328
+        ],
+        "other_text": null,
+        "other_bbox": [
+          144.0,
+          -36.0,
+          324.0,
+          72.0
+        ],
+        "object_count": 2,
+        "object_indexes": [
+          59000,
+          62
+        ]
+      },
+      {
+        "severity": "WARN",
+        "kind": "text-fill-edge",
+        "page": 1,
+        "message": "Text partially overlaps the edge of 1 filled region(s)",
+        "text": "Model B",
+        "text_bbox": [
+          242.3743896484375,
+          6.5485310554504395,
+          284.7083435058594,
+          18.54853057861328
+        ],
+        "other_text": null,
+        "other_bbox": [
+          108.0,
+          -36.0,
+          252.0,
+          36.0
+        ],
+        "object_count": 1,
+        "object_indexes": [
+          60
+        ]
+      },
+      {
+        "severity": "WARN",
+        "kind": "text-fill-edge",
+        "page": 1,
+        "message": "Text partially overlaps the edge of 2 filled region(s)",
+        "text": "Model C",
+        "text_bbox": [
+          342.3025207519531,
+          6.5485310554504395,
+          384.636474609375,
+          18.54853057861328
+        ],
+        "other_text": null,
+        "other_bbox": [
+          287.3999938964844,
+          -0.5999984741210938,
+          360.6000061035156,
+          72.5999984741211
+        ],
+        "object_count": 2,
+        "object_indexes": [
+          64000,
+          65
+        ]
+      }
+    ]
+  },
+  {
+    "figure": "07_stacked_bar.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "29369d746a94b6c42039b61c38f4810f98fe9429eedf94fec547bc32cdd2fab8",
+    "findings": []
+  },
+  {
+    "figure": "08_histogram.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "846af76f2d9f394d547054283eca40e6bc33441a1a8f46a03ecfe6fa4ffe9eff",
+    "findings": []
+  },
+  {
+    "figure": "09_box.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "2914acb331d5cd1ad361684fa1414dd310395597c94b4458145241ea7122d999",
+    "findings": []
+  },
+  {
+    "figure": "10_violin.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "4212580eef8b1b9fc932f847497786de9074d85db40c4e288bae64ac3fde53da",
+    "findings": []
+  },
+  {
+    "figure": "11_heatmap.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 15,
+    "contained_image_overlays": 0,
+    "sha256": "89d2b6c376e7c76af50871c9f5e53cf3aa9445bb954f6aab8cd092c9ea94dfaa",
+    "findings": []
+  },
+  {
+    "figure": "12_correlation.pdf",
+    "text_auditable": true,
+    "min_text_pt": 10.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 16,
+    "contained_image_overlays": 0,
+    "sha256": "10cf96f7d20d7742dd05672a0d5966b52cd68751d0797f635061f914ce08e507",
+    "findings": []
+  },
+  {
+    "figure": "13_errorbar.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "7ba9b5698636bbd64dcc0904fbc177bfc364ff2833b15a5fb22c18b5e81ca01c",
+    "findings": []
+  },
+  {
+    "figure": "14_prediction.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "02fb07f5e5afba4070833ef0c4192d7a25d33c696b8701fd27b893a81c0dd9b2",
+    "findings": []
+  },
+  {
+    "figure": "15_residual.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "5f74ffe2061ea28ff6a9aed61126c0a6531efb805fbead92229a59d0ba199772",
+    "findings": []
+  },
+  {
+    "figure": "16_qq.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "948e3871629f6bf49a11b8d449df56364e984e65a7ae63f23d154eb73e1e60b4",
+    "findings": []
+  },
+  {
+    "figure": "17_ecdf.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "24fdb8331a807e19d9790ee5bf4de39c7b3d5c801fa5aea3f7791ec848205d38",
+    "findings": []
+  },
+  {
+    "figure": "18_tornado.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "ca9fab6ae783c9c949e3a3123a0435598ba8dde2af618c73ab5da708bcc37ec2",
+    "findings": []
+  },
+  {
+    "figure": "19_radar.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "b5320c1ad0102398a9d8724375e23ced6279e8ae35ad0c1c7338773f9d06b1bf",
+    "findings": []
+  },
+  {
+    "figure": "20_pareto.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "4523c61629fedca22f89b759f62b686bb2e8d0fe216c35eaa3202066a4d90ae3",
+    "findings": []
+  },
+  {
+    "figure": "21_convergence.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "c9f22f5ed932cc84b55dfa80ea95c2a76a44412f23d1a4479c69b74f9a519b6a",
+    "findings": []
+  },
+  {
+    "figure": "22_contour.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "87972860de693a4f38ea4ff475a5bc727a9e18f38c307a5daacb708e561a8a46",
+    "findings": []
+  },
+  {
+    "figure": "23_surface.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "d6edc054fe0020d41e68426a87bb4fdfadbb0ba687e7ecb8cdbc7168183752d7",
+    "findings": []
+  },
+  {
+    "figure": "24_network.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 9,
+    "contained_image_overlays": 0,
+    "sha256": "dd19583977a89bf59344ca04a237c49958b3f1669e75fd1c429e721c5258b041",
+    "findings": []
+  },
+  {
+    "figure": "25_spatial.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "PASS",
+    "fail": 0,
+    "warn": 0,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "b2d659b3d07526efeb1356c42a083617b4ff3c765ac27e4ad39316d672be5dcb",
+    "findings": []
+  },
+  {
+    "figure": "26_donut.pdf",
+    "text_auditable": true,
+    "min_text_pt": 12.0,
+    "text_below_5pt": 0,
+    "collision_verdict": "REVIEW REQUIRED",
+    "fail": 0,
+    "warn": 2,
+    "contained_fill_overlays": 0,
+    "contained_image_overlays": 0,
+    "sha256": "9acd61f3260044326ba9aa3be796c012558d8949d856e19fa73fc7486afc2cba",
+    "findings": [
+      {
+        "severity": "WARN",
+        "kind": "text-fill-edge",
+        "page": 1,
+        "message": "Text partially overlaps the edge of 1 filled region(s)",
+        "text": "Total",
+        "text_bbox": [
+          140.1641387939453,
+          156.9414520263672,
+          164.64451599121094,
+          168.9414520263672
+        ],
+        "other_text": null,
+        "other_bbox": [
+          152.3985137939453,
+          50.56011962890625,
+          274.2644348144531,
+          257.20404052734375
+        ],
+        "object_count": 1,
+        "object_indexes": [
+          1
+        ]
+      },
+      {
+        "severity": "WARN",
+        "kind": "text-fill-edge",
+        "page": 1,
+        "message": "Text partially overlaps the edge of 1 filled region(s)",
+        "text": "100",
+        "text_bbox": [
+          143.3985137939453,
+          169.6504364013672,
+          161.3985137939453,
+          181.6504364013672
+        ],
+        "other_text": null,
+        "other_bbox": [
+          152.3985137939453,
+          50.56011962890625,
+          274.2644348144531,
+          257.20404052734375
+        ],
+        "object_count": 1,
+        "object_indexes": [
+          1
+        ]
+      }
+    ]
+  }
+]

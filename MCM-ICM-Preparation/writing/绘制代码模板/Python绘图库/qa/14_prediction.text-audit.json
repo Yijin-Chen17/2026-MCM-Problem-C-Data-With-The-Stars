@@ -1,0 +1,11 @@
+{
+  "auditable": true,
+  "minimum_required_pt": 5.0,
+  "minimum_found_pt": 12.0,
+  "text_run_count": 1,
+  "below_minimum_count": 0,
+  "below_minimum": [],
+  "warnings": [],
+  "pdf": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/figures/14_prediction.pdf",
+  "source_sha256": "02fb07f5e5afba4070833ef0c4192d7a25d33c696b8701fd27b893a81c0dd9b2"
+}

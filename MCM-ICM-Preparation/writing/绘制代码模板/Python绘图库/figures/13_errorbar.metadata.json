@@ -1,0 +1,179 @@
+{
+  "library_version": "2.0.0",
+  "created_utc": "2026-11-14T14:34:30.746753+00:00",
+  "config_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/configs/13_errorbar.json",
+  "data_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/data/intervals.csv",
+  "data_sha256": "f61c02c91d8f00d38d22b35774f4b28f5895827fc8f7f6ef78331104dc3ff2ce",
+  "sheet": "intervals",
+  "rows_read": 3,
+  "rows_excluded": 0,
+  "available_columns": [
+    "Model",
+    "Estimate",
+    "Lower",
+    "Upper"
+  ],
+  "resolved_fonts": [
+    "Times New Roman",
+    "DejaVu Serif"
+  ],
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "openpyxl": "3.1.5",
+    "networkx": "3.7"
+  },
+  "config": {
+    "kind": "errorbar",
+    "input": "../data/intervals.csv",
+    "sheet": "intervals",
+    "columns": {
+      "category": "Model",
+      "value": "Estimate",
+      "lower": "Lower",
+      "upper": "Upper"
+    },
+    "options": {
+      "interval_label": "Illustrative 95% CI"
+    },
+    "labels": {
+      "x": "Model",
+      "y": "Score (point)"
+    },
+    "output": "../figures/13_errorbar",
+    "display": {
+      "axes": {
+        "x": {
+          "label_size": 12,
+          "label_pad": 4,
+          "tick_size": 12,
+          "tick_pad": 3.5,
+          "rotation": 0,
+          "tick_labels": null
+        },
+        "y": {
+          "label_size": 12,
+          "label_pad": 4,
+          "tick_size": 12,
+          "tick_pad": 3.5,
+          "rotation": 0,
+          "limits": null,
+          "ticks": null,
+          "margin": null,
+          "step": null,
+          "format": null,
+          "scientific": null
+        },
+        "spines": {
+          "left": true,
+          "bottom": true,
+          "top": false,
+          "right": false,
+          "width": 0.8
+        }
+      },
+      "grid": {
+        "horizontal": {
+          "enabled": true,
+          "color": "#DDDDDD",
+          "alpha": 0.7,
+          "linestyle": "-",
+          "linewidth": 0.5
+        },
+        "vertical": {
+          "enabled": false,
+          "color": "#DDDDDD",
+          "alpha": 0.7,
+          "linestyle": "-",
+          "linewidth": 0.5
+        },
+        "minor": {
+          "enabled": false,
+          "color": "#DDDDDD",
+          "alpha": 0.7,
+          "linestyle": "-",
+          "linewidth": 0.5
+        }
+      },
+      "reference_lines": {
+        "horizontal": []
+      },
+      "legend": {
+        "enabled": true,
+        "title": "",
+        "position": "outside_top",
+        "columns": 1,
+        "font_size": 12,
+        "label_spacing": 0.5,
+        "column_spacing": 2,
+        "handletextpad": 0.8,
+        "border": false,
+        "pad": 0.3,
+        "frame_alpha": 1.0
+      },
+      "colors": [
+        "#0072B2",
+        "#D55E00",
+        "#009E73",
+        "#CC79A7",
+        "#E69F00",
+        "#56B4E9",
+        "#332288",
+        "#666666"
+      ],
+      "points": {
+        "area": 30,
+        "marker": "o",
+        "alpha": 0.8,
+        "edgecolor": "white",
+        "edgewidth": 0.35,
+        "enabled": true
+      },
+      "annotations": {
+        "enabled": false,
+        "format": ".1f",
+        "font_size": 12,
+        "color": "#222222",
+        "offset": [
+          0,
+          4
+        ]
+      },
+      "interval": {
+        "enabled": true,
+        "color": "auto",
+        "linewidth": 1.2,
+        "capsize": 4.0,
+        "capthick": 1.2
+      }
+    },
+    "style": {
+      "width_cm": 16,
+      "height_cm": 10,
+      "font_size": 12,
+      "font_family": [
+        "Times New Roman",
+        "DejaVu Serif"
+      ],
+      "dpi": 300,
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "background": "white",
+      "transparent": false,
+      "title_enabled": false,
+      "title_size": 12
+    }
+  },
+  "outputs": [
+    "13_errorbar.pdf",
+    "13_errorbar.svg",
+    "13_errorbar.png"
+  ],
+  "note": "示例数据为模拟数据。替换后请自行在图注记录真实数据来源及区间含义。"
+}

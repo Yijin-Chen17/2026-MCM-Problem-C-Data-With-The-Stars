@@ -1,0 +1,179 @@
+{
+  "library_version": "2.0.0",
+  "created_utc": "2026-11-14T14:34:29.896789+00:00",
+  "config_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/configs/06_grouped_bar.json",
+  "data_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/data/comparison.csv",
+  "data_sha256": "f4260d18e5fba688390ad272b381114beba159258282b2acc0c82463f18141f1",
+  "sheet": "comparison",
+  "rows_read": 5,
+  "rows_excluded": 0,
+  "available_columns": [
+    "Scenario",
+    "Model_A",
+    "Model_B",
+    "Model_C"
+  ],
+  "resolved_fonts": [
+    "Times New Roman",
+    "DejaVu Serif"
+  ],
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "openpyxl": "3.1.5",
+    "networkx": "3.7"
+  },
+  "config": {
+    "kind": "grouped_bar",
+    "input": "../data/comparison.csv",
+    "sheet": "comparison",
+    "columns": {
+      "category": "Scenario",
+      "ys": [
+        "Model_A",
+        "Model_B",
+        "Model_C"
+      ]
+    },
+    "options": {
+      "series_labels": [
+        "Model A",
+        "Model B",
+        "Model C"
+      ]
+    },
+    "labels": {
+      "x": "Scenario",
+      "y": "Cost (CNY)"
+    },
+    "output": "../figures/06_grouped_bar",
+    "display": {
+      "axes": {
+        "x": {
+          "label_size": 12,
+          "label_pad": 4,
+          "tick_size": 12,
+          "tick_pad": 3.5,
+          "rotation": 0,
+          "tick_labels": null
+        },
+        "y": {
+          "label_size": 12,
+          "label_pad": 4,
+          "tick_size": 12,
+          "tick_pad": 3.5,
+          "rotation": 0,
+          "limits": null,
+          "ticks": null,
+          "margin": null,
+          "step": null,
+          "format": null,
+          "scientific": null
+        },
+        "spines": {
+          "left": true,
+          "bottom": true,
+          "top": false,
+          "right": false,
+          "width": 0.8
+        }
+      },
+      "grid": {
+        "horizontal": {
+          "enabled": true,
+          "color": "#DDDDDD",
+          "alpha": 0.7,
+          "linestyle": "-",
+          "linewidth": 0.5
+        },
+        "vertical": {
+          "enabled": false,
+          "color": "#DDDDDD",
+          "alpha": 0.7,
+          "linestyle": "-",
+          "linewidth": 0.5
+        },
+        "minor": {
+          "enabled": false,
+          "color": "#DDDDDD",
+          "alpha": 0.7,
+          "linestyle": "-",
+          "linewidth": 0.5
+        }
+      },
+      "reference_lines": {
+        "horizontal": []
+      },
+      "legend": {
+        "enabled": true,
+        "title": "",
+        "position": "outside_top",
+        "columns": 3,
+        "font_size": 12,
+        "label_spacing": 0.5,
+        "column_spacing": 2,
+        "handletextpad": 0.8,
+        "border": false,
+        "pad": 0.3,
+        "frame_alpha": 1.0
+      },
+      "colors": [
+        "#0072B2",
+        "#D55E00",
+        "#009E73",
+        "#CC79A7",
+        "#E69F00",
+        "#56B4E9",
+        "#332288",
+        "#666666"
+      ],
+      "series": {},
+      "annotations": {
+        "enabled": false,
+        "format": ".1f",
+        "font_size": 12,
+        "color": "#222222",
+        "offset": [
+          0,
+          4
+        ]
+      },
+      "bar": {
+        "horizontal": false,
+        "edgecolor": "white",
+        "edgewidth": 0.4,
+        "group_width": 0.8,
+        "gap": 0.06,
+        "hatches": true
+      }
+    },
+    "style": {
+      "width_cm": 16,
+      "height_cm": 10,
+      "font_size": 12,
+      "font_family": [
+        "Times New Roman",
+        "DejaVu Serif"
+      ],
+      "dpi": 300,
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "background": "white",
+      "transparent": false,
+      "title_enabled": false,
+      "title_size": 12
+    }
+  },
+  "outputs": [
+    "06_grouped_bar.pdf",
+    "06_grouped_bar.svg",
+    "06_grouped_bar.png"
+  ],
+  "note": "示例数据为模拟数据。替换后请自行在图注记录真实数据来源及区间含义。"
+}

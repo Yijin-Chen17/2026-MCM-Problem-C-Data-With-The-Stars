@@ -1,0 +1,129 @@
+{
+  "library_version": "2.0.0",
+  "created_utc": "2026-11-14T14:34:30.457226+00:00",
+  "config_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/configs/11_heatmap.json",
+  "data_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/data/comparison.csv",
+  "data_sha256": "f4260d18e5fba688390ad272b381114beba159258282b2acc0c82463f18141f1",
+  "sheet": "comparison",
+  "rows_read": 5,
+  "rows_excluded": 0,
+  "available_columns": [
+    "Scenario",
+    "Model_A",
+    "Model_B",
+    "Model_C"
+  ],
+  "resolved_fonts": [
+    "Times New Roman",
+    "DejaVu Serif"
+  ],
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "openpyxl": "3.1.5",
+    "networkx": "3.7"
+  },
+  "config": {
+    "kind": "heatmap",
+    "input": "../data/comparison.csv",
+    "sheet": "comparison",
+    "columns": {
+      "row": "Scenario",
+      "ys": [
+        "Model_A",
+        "Model_B",
+        "Model_C"
+      ]
+    },
+    "options": {
+      "series_labels": [
+        "Model A",
+        "Model B",
+        "Model C"
+      ]
+    },
+    "labels": {
+      "x": "Model",
+      "y": "Scenario"
+    },
+    "output": "../figures/11_heatmap",
+    "style": {
+      "width_cm": 16,
+      "height_cm": 12,
+      "font_size": 12,
+      "font_family": [
+        "Times New Roman",
+        "DejaVu Serif"
+      ],
+      "dpi": 300,
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "background": "white",
+      "transparent": false,
+      "title_enabled": false,
+      "title_size": 12
+    },
+    "display": {
+      "axes": {
+        "x": {
+          "label_size": 12,
+          "label_pad": 4,
+          "tick_size": 12,
+          "tick_pad": 3.5,
+          "rotation": 0,
+          "tick_labels": null
+        },
+        "y": {
+          "label_size": 12,
+          "label_pad": 4,
+          "tick_size": 12,
+          "tick_pad": 3.5,
+          "rotation": 0,
+          "tick_labels": null
+        }
+      },
+      "colorbar": {
+        "enabled": true,
+        "label": "Cost (CNY)",
+        "orientation": "vertical",
+        "position": "right",
+        "shrink": 1.0,
+        "fraction": 0.05,
+        "pad": 0.03,
+        "ticks": null,
+        "format": null,
+        "font_size": 12
+      },
+      "colormap": {
+        "name": "viridis",
+        "reverse": false,
+        "limits": [
+          400,
+          650
+        ]
+      },
+      "heatmap": {
+        "annotate": true,
+        "format": ".0f",
+        "font_size": 12,
+        "text_color": "auto",
+        "edges": true,
+        "edgecolor": "white",
+        "edgewidth": 0.5,
+        "square": false
+      }
+    }
+  },
+  "outputs": [
+    "11_heatmap.pdf",
+    "11_heatmap.svg",
+    "11_heatmap.png"
+  ],
+  "note": "示例数据为模拟数据。替换后请自行在图注记录真实数据来源及区间含义。"
+}

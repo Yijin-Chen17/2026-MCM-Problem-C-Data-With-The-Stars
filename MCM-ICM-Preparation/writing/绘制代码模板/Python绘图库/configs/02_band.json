@@ -1,0 +1,75 @@
+{
+  "kind": "band",
+  "input": "../data/band.csv",
+  "sheet": "band",
+  "columns": {
+    "x": "Time",
+    "y": "Prediction",
+    "lower": "Lower",
+    "upper": "Upper"
+  },
+  "options": {
+    "series_label": "Prediction",
+    "interval_label": "Illustrative interval"
+  },
+  "labels": {
+    "x": "Time (day)",
+    "y": "Output (unit)"
+  },
+  "output": "../figures/02_band",
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": true
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "reference_lines": {
+      "horizontal": [],
+      "vertical": []
+    },
+    "legend": {
+      "enabled": true,
+      "position": "outside_top",
+      "columns": 1
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "line": {
+      "enabled": true,
+      "linewidth": 1.2,
+      "linestyle": "-",
+      "alpha": 1.0
+    },
+    "markers": {
+      "enabled": false,
+      "marker": "o",
+      "size": 5,
+      "edgecolor": "none",
+      "edgewidth": 0.0,
+      "every": 1
+    },
+    "fill": {
+      "enabled": true,
+      "alpha": 0.2,
+      "edgecolor": "none",
+      "linewidth": 0.0
+    },
+    "boundary": {
+      "enabled": false,
+      "color": "#0072B2",
+      "linewidth": 1.0,
+      "linestyle": ":"
+    }
+  }
+}

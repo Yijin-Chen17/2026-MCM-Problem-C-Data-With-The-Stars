@@ -1,0 +1,171 @@
+{
+  "library_version": "2.0.0",
+  "created_utc": "2026-11-14T14:34:31.227611+00:00",
+  "config_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/configs/18_tornado.json",
+  "data_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/data/sensitivity.csv",
+  "data_sha256": "895e90da9fbdaf6967bba19b95635fff3202601a2050a5800860503ca3bf4973",
+  "sheet": "sensitivity",
+  "rows_read": 5,
+  "rows_excluded": 0,
+  "available_columns": [
+    "Parameter",
+    "Low",
+    "High"
+  ],
+  "resolved_fonts": [
+    "Times New Roman",
+    "DejaVu Serif"
+  ],
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "openpyxl": "3.1.5",
+    "networkx": "3.7"
+  },
+  "config": {
+    "kind": "tornado",
+    "input": "../data/sensitivity.csv",
+    "sheet": "sensitivity",
+    "columns": {
+      "parameter": "Parameter",
+      "low": "Low",
+      "high": "High"
+    },
+    "options": {
+      "baseline": 100
+    },
+    "labels": {
+      "x": "Change from baseline (unit)",
+      "y": "Parameter"
+    },
+    "output": "../figures/18_tornado",
+    "style": {
+      "width_cm": 16,
+      "height_cm": 12,
+      "font_size": 12,
+      "font_family": [
+        "Times New Roman",
+        "DejaVu Serif"
+      ],
+      "dpi": 300,
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "background": "white",
+      "transparent": false,
+      "title_enabled": false,
+      "title_size": 12
+    },
+    "display": {
+      "axes": {
+        "x": {
+          "label_size": 12,
+          "label_pad": 4,
+          "tick_size": 12,
+          "tick_pad": 3.5,
+          "rotation": 0,
+          "limits": null,
+          "ticks": null,
+          "margin": null,
+          "step": null,
+          "format": null,
+          "scientific": null
+        },
+        "y": {
+          "label_size": 12,
+          "label_pad": 4,
+          "tick_size": 12,
+          "tick_pad": 3.5,
+          "rotation": 0,
+          "tick_labels": null
+        },
+        "spines": {
+          "left": true,
+          "bottom": true,
+          "top": false,
+          "right": false,
+          "width": 0.8
+        }
+      },
+      "grid": {
+        "horizontal": {
+          "enabled": false,
+          "color": "#DDDDDD",
+          "alpha": 0.7,
+          "linestyle": "-",
+          "linewidth": 0.5
+        },
+        "vertical": {
+          "enabled": true,
+          "color": "#DDDDDD",
+          "alpha": 0.7,
+          "linestyle": "-",
+          "linewidth": 0.5
+        },
+        "minor": {
+          "enabled": false,
+          "color": "#DDDDDD",
+          "alpha": 0.7,
+          "linestyle": "-",
+          "linewidth": 0.5
+        }
+      },
+      "reference_lines": {
+        "vertical": []
+      },
+      "zero_line": {
+        "enabled": true,
+        "color": "#555555",
+        "linestyle": "--",
+        "linewidth": 1.1,
+        "label": "Zero change"
+      },
+      "legend": {
+        "enabled": true,
+        "title": "",
+        "position": "outside_top",
+        "columns": 1,
+        "font_size": 12,
+        "label_spacing": 0.5,
+        "column_spacing": 2,
+        "handletextpad": 0.8,
+        "border": false,
+        "pad": 0.3,
+        "frame_alpha": 1.0
+      },
+      "annotations": {
+        "enabled": false,
+        "format": ".1f",
+        "font_size": 12,
+        "color": "#222222",
+        "offset": [
+          0,
+          4
+        ]
+      },
+      "tornado": {
+        "height": 0.52,
+        "alpha": 1.0,
+        "fill_color": "#DDE5ED",
+        "edgecolor": "none",
+        "edgewidth": 0.0,
+        "low_marker": "o",
+        "high_marker": "s",
+        "point_area": 30.0,
+        "low_color": "#0072B2",
+        "high_color": "#D55E00"
+      }
+    }
+  },
+  "outputs": [
+    "18_tornado.pdf",
+    "18_tornado.svg",
+    "18_tornado.png"
+  ],
+  "note": "示例数据为模拟数据。替换后请自行在图注记录真实数据来源及区间含义。"
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "violin",
+  "input": "../data/samples.csv",
+  "sheet": "samples",
+  "columns": {
+    "group": "Group",
+    "value": "Value"
+  },
+  "options": {},
+  "labels": {
+    "x": "Group",
+    "y": "Error (unit)"
+  },
+  "output": "../figures/10_violin",
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": true
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "reference_lines": {
+      "horizontal": []
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "sample_points": {
+      "enabled": true,
+      "area": 9.0,
+      "alpha": 0.55,
+      "jitter": 0.08,
+      "seed": 2026,
+      "marker": "o"
+    },
+    "violin": {
+      "width": 0.75,
+      "alpha": 0.28,
+      "edgecolor": "auto",
+      "edgewidth": 1.0,
+      "median": true,
+      "mean": false,
+      "extrema": false
+    }
+  }
+}

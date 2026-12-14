@@ -1,0 +1,62 @@
+{
+  "kind": "stacked_bar",
+  "input": "../data/composition.csv",
+  "sheet": "composition",
+  "columns": {
+    "category": "Scenario",
+    "ys": [
+      "Labor",
+      "Transport",
+      "Equipment"
+    ]
+  },
+  "options": {
+    "normalize": true,
+    "series_labels": [
+      "Labor",
+      "Transport",
+      "Equipment"
+    ]
+  },
+  "labels": {
+    "x": "Scenario",
+    "y": "Share (%)"
+  },
+  "output": "../figures/07_stacked_bar",
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": true
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "legend": {
+      "enabled": true,
+      "position": "outside_top",
+      "columns": 3
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "annotations": {
+      "enabled": false,
+      "format": ".1f"
+    },
+    "bar": {
+      "horizontal": false,
+      "edgecolor": "white",
+      "edgewidth": 0.4,
+      "width": 0.65,
+      "total_labels": false
+    }
+  }
+}

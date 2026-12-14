@@ -1,0 +1,137 @@
+{
+  "library_version": "2.0.0",
+  "created_utc": "2026-11-14T14:34:31.333466+00:00",
+  "config_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/configs/19_radar.json",
+  "data_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/data/radar.csv",
+  "data_sha256": "47473bb9695a2115ce0a4eb2fdff8fc18c6a16e2261d81e340527061dfd37718",
+  "sheet": "radar",
+  "rows_read": 5,
+  "rows_excluded": 0,
+  "available_columns": [
+    "Metric",
+    "Model_A",
+    "Model_B"
+  ],
+  "resolved_fonts": [
+    "Times New Roman",
+    "DejaVu Serif"
+  ],
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "openpyxl": "3.1.5",
+    "networkx": "3.7"
+  },
+  "config": {
+    "kind": "radar",
+    "input": "../data/radar.csv",
+    "sheet": "radar",
+    "columns": {
+      "metric": "Metric",
+      "ys": [
+        "Model_A",
+        "Model_B"
+      ]
+    },
+    "options": {
+      "series_labels": [
+        "Model A",
+        "Model B"
+      ]
+    },
+    "labels": {},
+    "output": "../figures/19_radar",
+    "style": {
+      "width_cm": 16,
+      "height_cm": 14,
+      "font_size": 12,
+      "font_family": [
+        "Times New Roman",
+        "DejaVu Serif"
+      ],
+      "dpi": 300,
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "background": "white",
+      "transparent": false,
+      "title_enabled": false,
+      "title_size": 12
+    },
+    "display": {
+      "legend": {
+        "enabled": true,
+        "title": "",
+        "position": "outside_top",
+        "columns": 2,
+        "font_size": 12,
+        "label_spacing": 0.5,
+        "column_spacing": 2,
+        "handletextpad": 0.8,
+        "border": false,
+        "pad": 0.3,
+        "frame_alpha": 1.0
+      },
+      "colors": [
+        "#0072B2",
+        "#D55E00",
+        "#009E73",
+        "#CC79A7",
+        "#E69F00",
+        "#56B4E9",
+        "#332288",
+        "#666666"
+      ],
+      "series": {
+        "Model_A": {
+          "linestyle": "-",
+          "marker": "o"
+        },
+        "Model_B": {
+          "linestyle": "--",
+          "marker": "s"
+        }
+      },
+      "line": {
+        "enabled": true,
+        "linewidth": 1.2,
+        "linestyle": "-",
+        "alpha": 1.0
+      },
+      "markers": {
+        "enabled": true,
+        "marker": "o",
+        "size": 3,
+        "edgecolor": "none",
+        "edgewidth": 0.0,
+        "every": 1
+      },
+      "fill": {
+        "enabled": true,
+        "alpha": 0.06,
+        "edgecolor": "none",
+        "linewidth": 0.0
+      },
+      "radar": {
+        "rings": true,
+        "spokes": true,
+        "step": 0.25,
+        "label_pad": 17.0,
+        "scale_label": true,
+        "scale_label_size": 12,
+        "thresholds": []
+      }
+    }
+  },
+  "outputs": [
+    "19_radar.pdf",
+    "19_radar.svg",
+    "19_radar.png"
+  ],
+  "note": "示例数据为模拟数据。替换后请自行在图注记录真实数据来源及区间含义。"
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "bar",
+  "input": "../data/comparison.csv",
+  "sheet": "comparison",
+  "columns": {
+    "category": "Scenario",
+    "value": "Model_A"
+  },
+  "options": {},
+  "labels": {
+    "x": "Scenario",
+    "y": "Cost (CNY)"
+  },
+  "output": "../figures/05_bar",
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": true
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "annotations": {
+      "enabled": false,
+      "format": ".1f"
+    },
+    "bar": {
+      "horizontal": false,
+      "edgecolor": "white",
+      "edgewidth": 0.4,
+      "width": 0.65
+    }
+  }
+}

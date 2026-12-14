@@ -1,0 +1,35 @@
+{
+  "kind": "network",
+  "input": "../data/edges.csv",
+  "sheet": "edges",
+  "columns": {
+    "source": "Source",
+    "target": "Target",
+    "weight": "Weight"
+  },
+  "options": {
+    "directed": false,
+    "seed": 42
+  },
+  "labels": {},
+  "output": "../figures/24_network",
+  "style": {
+    "height_cm": 12
+  },
+  "display": {
+    "network": {
+      "node_size": 700.0,
+      "node_color": "#0072B2",
+      "node_edgecolor": "white",
+      "node_edgewidth": 1.0,
+      "labels": true,
+      "label_color": "white",
+      "edge_color": "#9AA5B1",
+      "edge_width_min": 0.7,
+      "edge_width_max": 2.5,
+      "edge_alpha": 1.0,
+      "weight_labels": false,
+      "weight_format": ".2g"
+    }
+  }
+}

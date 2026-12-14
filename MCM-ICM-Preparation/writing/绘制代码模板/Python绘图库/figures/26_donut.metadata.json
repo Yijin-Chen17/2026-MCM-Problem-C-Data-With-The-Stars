@@ -1,0 +1,102 @@
+{
+  "library_version": "2.0.0",
+  "created_utc": "2026-11-14T14:34:32.225669+00:00",
+  "config_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/configs/26_donut.json",
+  "data_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/data/shares.csv",
+  "data_sha256": "b9bed137e4e8e5811b5d960fb6a767e28e2048ed2a4afb057c391332358b7c34",
+  "sheet": "shares",
+  "rows_read": 4,
+  "rows_excluded": 0,
+  "available_columns": [
+    "Category",
+    "Value"
+  ],
+  "resolved_fonts": [
+    "Times New Roman",
+    "DejaVu Serif"
+  ],
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "openpyxl": "3.1.5",
+    "networkx": "3.7"
+  },
+  "config": {
+    "kind": "donut",
+    "input": "../data/shares.csv",
+    "sheet": "shares",
+    "columns": {
+      "category": "Category",
+      "value": "Value"
+    },
+    "options": {},
+    "labels": {},
+    "output": "../figures/26_donut",
+    "style": {
+      "width_cm": 16,
+      "height_cm": 12,
+      "font_size": 12,
+      "font_family": [
+        "Times New Roman",
+        "DejaVu Serif"
+      ],
+      "dpi": 300,
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "background": "white",
+      "transparent": false,
+      "title_enabled": false,
+      "title_size": 12
+    },
+    "display": {
+      "legend": {
+        "enabled": true,
+        "title": "",
+        "position": "outside_right",
+        "columns": 1,
+        "font_size": 12,
+        "label_spacing": 0.5,
+        "column_spacing": 2,
+        "handletextpad": 0.8,
+        "border": false,
+        "pad": 0.3,
+        "frame_alpha": 1.0
+      },
+      "colors": [
+        "#0072B2",
+        "#D55E00",
+        "#009E73",
+        "#CC79A7",
+        "#E69F00",
+        "#56B4E9",
+        "#332288",
+        "#666666"
+      ],
+      "donut": {
+        "width": 0.42,
+        "startangle": 90.0,
+        "clockwise": true,
+        "edgecolor": "white",
+        "edgewidth": 1.0,
+        "center": true,
+        "center_label": "Total",
+        "total": true,
+        "percent": false,
+        "percent_format": ".1%",
+        "percent_distance": 0.8
+      }
+    }
+  },
+  "outputs": [
+    "26_donut.pdf",
+    "26_donut.svg",
+    "26_donut.png"
+  ],
+  "note": "示例数据为模拟数据。替换后请自行在图注记录真实数据来源及区间含义。"
+}

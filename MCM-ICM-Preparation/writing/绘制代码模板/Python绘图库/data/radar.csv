@@ -1,0 +1,6 @@
+﻿Metric,Model_A,Model_B
+Accuracy,0.85,0.76
+Speed,0.6,0.88
+Stability,0.78,0.7
+Coverage,0.72,0.81
+Efficiency,0.66,0.84

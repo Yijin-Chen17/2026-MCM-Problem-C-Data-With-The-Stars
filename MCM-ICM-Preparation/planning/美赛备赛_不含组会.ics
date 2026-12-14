@@ -1,0 +1,540 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MCM Preparation//CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:美赛备赛
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:222d8eda-fe78-4f32-8a46-6f99e569c82f@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261111T124500Z
+DTEND:20261111T141500Z
+SUMMARY:美赛备赛 W01｜模型理解
+DESCRIPTION:本周成果：选定一种主写作工具，跑通现有模板
+ ；完成一份含公式、引用、图表的短文 PDF\n本次环节：
+ 模型理解。\n计划：每周7–9小时（包含另行安排的组会
+ ）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:96c01a18-a99c-42f2-967e-1bc3d1a3c45c@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261113T070000Z
+DTEND:20261113T090000Z
+SUMMARY:美赛备赛 W01｜论文精读与写作
+DESCRIPTION:本周成果：选定一种主写作工具，跑通现有模板
+ ；完成一份含公式、引用、图表的短文 PDF\n本次环节：
+ 论文精读与写作。\n计划：每周7–9小时（包含另行安排
+ 的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:db33c08d-0a3e-43e3-b3fe-821e82376707@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261114T060000Z
+DTEND:20261114T080000Z
+SUMMARY:美赛备赛 W01｜图表与案例练习
+DESCRIPTION:本周成果：选定一种主写作工具，跑通现有模板
+ ；完成一份含公式、引用、图表的短文 PDF\n本次环节：
+ 图表与案例练习。\n计划：每周7–9小时（包含另行安排
+ 的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:ce4ca662-a53f-48a8-b8fe-6edf67f3bd0e@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261115T060000Z
+DTEND:20261115T073000Z
+SUMMARY:美赛备赛 W01｜整合与修订
+DESCRIPTION:本周成果：选定一种主写作工具，跑通现有模板
+ ；完成一份含公式、引用、图表的短文 PDF\n本次环节：
+ 整合与修订。\n计划：每周7–9小时（包含另行安排的组
+ 会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:390a20cd-e762-490c-a85f-80d23307fc8c@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261118T124500Z
+DTEND:20261118T141500Z
+SUMMARY:美赛备赛 W02｜模型理解
+DESCRIPTION:本周成果：精读一篇与拟选题型接近的优秀论文
+ ；画出问题—模型—证据—结论结构，写一页提纲。测
+ 验周按 7 小时执行\n本次环节：模型理解。\n计划：每周7
+ –9小时（包含另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:a7259842-421f-4b62-9990-6d89c7541f73@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261120T070000Z
+DTEND:20261120T080000Z
+SUMMARY:美赛备赛 W02｜论文精读与写作
+DESCRIPTION:本周成果：精读一篇与拟选题型接近的优秀论文
+ ；画出问题—模型—证据—结论结构，写一页提纲。测
+ 验周按 7 小时执行\n本次环节：论文精读与写作。\n计划
+ ：每周7–9小时（包含另行安排的组会）；本日程不包含
+ 组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:9e8885d7-f01c-46db-8ae5-2b1089cf8538@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261121T060000Z
+DTEND:20261121T080000Z
+SUMMARY:美赛备赛 W02｜图表与案例练习
+DESCRIPTION:本周成果：精读一篇与拟选题型接近的优秀论文
+ ；画出问题—模型—证据—结论结构，写一页提纲。测
+ 验周按 7 小时执行\n本次环节：图表与案例练习。\n计划
+ ：每周7–9小时（包含另行安排的组会）；本日程不包含
+ 组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:2a699f9a-2f66-4a91-ab8b-437224406a5c@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261122T060000Z
+DTEND:20261122T073000Z
+SUMMARY:美赛备赛 W02｜整合与修订
+DESCRIPTION:本周成果：精读一篇与拟选题型接近的优秀论文
+ ；画出问题—模型—证据—结论结构，写一页提纲。测
+ 验周按 7 小时执行\n本次环节：整合与修订。\n计划：每
+ 周7–9小时（包含另行安排的组会）；本日程不包含组会
+ 。
+END:VEVENT
+BEGIN:VEVENT
+UID:52a90736-ae9b-4c7c-8683-ad3c2a8482bc@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261125T124500Z
+DTEND:20261125T141500Z
+SUMMARY:美赛备赛 W03｜模型理解
+DESCRIPTION:本周成果：用仓库 EDA 与清洗文档理解缺失、异
+ 常和标准化；完成数据说明、假设与符号表。测验周按 7
+  小时执行\n本次环节：模型理解。\n计划：每周7–9小时
+ （包含另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:0237fef4-d034-4ecc-81c6-1409408dff6c@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261127T070000Z
+DTEND:20261127T080000Z
+SUMMARY:美赛备赛 W03｜论文精读与写作
+DESCRIPTION:本周成果：用仓库 EDA 与清洗文档理解缺失、异
+ 常和标准化；完成数据说明、假设与符号表。测验周按 7
+  小时执行\n本次环节：论文精读与写作。\n计划：每周7
+ –9小时（包含另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:1614ebf3-230d-4824-9321-169ce15d4bc5@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261128T060000Z
+DTEND:20261128T080000Z
+SUMMARY:美赛备赛 W03｜图表与案例练习
+DESCRIPTION:本周成果：用仓库 EDA 与清洗文档理解缺失、异
+ 常和标准化；完成数据说明、假设与符号表。测验周按 7
+  小时执行\n本次环节：图表与案例练习。\n计划：每周7
+ –9小时（包含另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:838f5425-2fac-4737-a1e8-dee75a7d6d85@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261129T060000Z
+DTEND:20261129T073000Z
+SUMMARY:美赛备赛 W03｜整合与修订
+DESCRIPTION:本周成果：用仓库 EDA 与清洗文档理解缺失、异
+ 常和标准化；完成数据说明、假设与符号表。测验周按 7
+  小时执行\n本次环节：整合与修订。\n计划：每周7–9小
+ 时（包含另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:2f81de7f-159d-449b-bc11-61463754f831@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261202T124500Z
+DTEND:20261202T141500Z
+SUMMARY:美赛备赛 W04｜模型理解
+DESCRIPTION:本周成果：理解线性回归基准、误差与诊断；利
+ 用现有 baseline 写模型建立、结果与局限两页\n本次环节
+ ：模型理解。\n计划：每周7–9小时（包含另行安排的组
+ 会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:9c79a78a-024e-4725-9fef-cfc3b2ed25b9@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261204T070000Z
+DTEND:20261204T090000Z
+SUMMARY:美赛备赛 W04｜论文精读与写作
+DESCRIPTION:本周成果：理解线性回归基准、误差与诊断；利
+ 用现有 baseline 写模型建立、结果与局限两页\n本次环节
+ ：论文精读与写作。\n计划：每周7–9小时（包含另行安
+ 排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:cf1b3e8e-4ffd-498b-bd2c-586b8d036541@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261205T060000Z
+DTEND:20261205T080000Z
+SUMMARY:美赛备赛 W04｜图表与案例练习
+DESCRIPTION:本周成果：理解线性回归基准、误差与诊断；利
+ 用现有 baseline 写模型建立、结果与局限两页\n本次环节
+ ：图表与案例练习。\n计划：每周7–9小时（包含另行安
+ 排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:2ad19ad2-8400-40a2-bd39-c65a6b716a30@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261206T060000Z
+DTEND:20261206T073000Z
+SUMMARY:美赛备赛 W04｜整合与修订
+DESCRIPTION:本周成果：理解线性回归基准、误差与诊断；利
+ 用现有 baseline 写模型建立、结果与局限两页\n本次环节
+ ：整合与修订。\n计划：每周7–9小时（包含另行安排的
+ 组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:a02af424-1528-4f07-9880-cd41ab1ab54a@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261209T124500Z
+DTEND:20261209T141500Z
+SUMMARY:美赛备赛 W05｜模型理解
+DESCRIPTION:本周成果：学习评价与优化的基础区别；选一个
+ 符合练习题的方法完成“为什么选它、如何计算、有什
+ 么局限”说明\n本次环节：模型理解。\n计划：每周7–9
+ 小时（包含另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:5bca132b-ebc8-41e6-809a-ccb44a42ad0b@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261211T070000Z
+DTEND:20261211T090000Z
+SUMMARY:美赛备赛 W05｜论文精读与写作
+DESCRIPTION:本周成果：学习评价与优化的基础区别；选一个
+ 符合练习题的方法完成“为什么选它、如何计算、有什
+ 么局限”说明\n本次环节：论文精读与写作。\n计划：每
+ 周7–9小时（包含另行安排的组会）；本日程不包含组会
+ 。
+END:VEVENT
+BEGIN:VEVENT
+UID:c7da130a-c071-4bec-be9a-62d3f27ff9d2@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261212T060000Z
+DTEND:20261212T080000Z
+SUMMARY:美赛备赛 W05｜图表与案例练习
+DESCRIPTION:本周成果：学习评价与优化的基础区别；选一个
+ 符合练习题的方法完成“为什么选它、如何计算、有什
+ 么局限”说明\n本次环节：图表与案例练习。\n计划：每
+ 周7–9小时（包含另行安排的组会）；本日程不包含组会
+ 。
+END:VEVENT
+BEGIN:VEVENT
+UID:b6f43961-3b47-46b8-b72c-c81a665e812e@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261213T060000Z
+DTEND:20261213T073000Z
+SUMMARY:美赛备赛 W05｜整合与修订
+DESCRIPTION:本周成果：学习评价与优化的基础区别；选一个
+ 符合练习题的方法完成“为什么选它、如何计算、有什
+ 么局限”说明\n本次环节：整合与修订。\n计划：每周7–
+ 9小时（包含另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:d618db88-3acd-422b-974b-4f53d7ad51af@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261216T124500Z
+DTEND:20261216T141500Z
+SUMMARY:美赛备赛 W06｜模型理解
+DESCRIPTION:本周成果：统一图表字体、配色、单位、图注；
+ 完成趋势图、关系图、比较图和流程图各一个可复用示
+ 例\n本次环节：模型理解。\n计划：每周7–9小时（包含
+ 另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:7150f449-f677-486f-86a4-e3bda30e6472@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261218T070000Z
+DTEND:20261218T090000Z
+SUMMARY:美赛备赛 W06｜论文精读与写作
+DESCRIPTION:本周成果：统一图表字体、配色、单位、图注；
+ 完成趋势图、关系图、比较图和流程图各一个可复用示
+ 例\n本次环节：论文精读与写作。\n计划：每周7–9小时
+ （包含另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:54756d94-512b-42e2-883a-082d87e19271@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261219T060000Z
+DTEND:20261219T080000Z
+SUMMARY:美赛备赛 W06｜图表与案例练习
+DESCRIPTION:本周成果：统一图表字体、配色、单位、图注；
+ 完成趋势图、关系图、比较图和流程图各一个可复用示
+ 例\n本次环节：图表与案例练习。\n计划：每周7–9小时
+ （包含另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:cdaa9470-643b-4269-a19b-bd1fb8230c7b@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261220T060000Z
+DTEND:20261220T073000Z
+SUMMARY:美赛备赛 W06｜整合与修订
+DESCRIPTION:本周成果：统一图表字体、配色、单位、图注；
+ 完成趋势图、关系图、比较图和流程图各一个可复用示
+ 例\n本次环节：整合与修订。\n计划：每周7–9小时（包
+ 含另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:564cab2b-e77c-46d6-8b0f-8ef13f6c3b88@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261223T124500Z
+DTEND:20261223T141500Z
+SUMMARY:美赛备赛 W07｜模型理解
+DESCRIPTION:本周成果：理解参数扰动与敏感性分析；给练习
+ 模型做一次扰动实验，写稳健性、优缺点与改进段落\n本
+ 次环节：模型理解。\n计划：每周7–9小时（包含另行安
+ 排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:7bcc7bcd-b0cf-4457-999c-1107b65cbb37@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261225T070000Z
+DTEND:20261225T090000Z
+SUMMARY:美赛备赛 W07｜论文精读与写作
+DESCRIPTION:本周成果：理解参数扰动与敏感性分析；给练习
+ 模型做一次扰动实验，写稳健性、优缺点与改进段落\n本
+ 次环节：论文精读与写作。\n计划：每周7–9小时（包含
+ 另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:96b76e92-3b19-4463-a9db-b18d04057691@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261226T060000Z
+DTEND:20261226T080000Z
+SUMMARY:美赛备赛 W07｜图表与案例练习
+DESCRIPTION:本周成果：理解参数扰动与敏感性分析；给练习
+ 模型做一次扰动实验，写稳健性、优缺点与改进段落\n本
+ 次环节：图表与案例练习。\n计划：每周7–9小时（包含
+ 另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:b3084210-6a6b-4d07-ae6b-9f0d1bd65c97@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261227T060000Z
+DTEND:20261227T073000Z
+SUMMARY:美赛备赛 W07｜整合与修订
+DESCRIPTION:本周成果：理解参数扰动与敏感性分析；给练习
+ 模型做一次扰动实验，写稳健性、优缺点与改进段落\n本
+ 次环节：整合与修订。\n计划：每周7–9小时（包含另行
+ 安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:2da93243-9ab1-45d2-b40f-9f74122ffb14@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20261230T124500Z
+DTEND:20261230T141500Z
+SUMMARY:美赛备赛 W08｜模型理解
+DESCRIPTION:本周成果：整合已有成果形成第一份完整练习稿
+ ；补写 Summary，检查引用和逻辑衔接\n本次环节：模型理
+ 解。\n计划：每周7–9小时（包含另行安排的组会）；本
+ 日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:ad01c5cd-e1dc-47b6-aab5-76772e116ba4@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270101T070000Z
+DTEND:20270101T090000Z
+SUMMARY:美赛备赛 W08｜论文精读与写作
+DESCRIPTION:本周成果：整合已有成果形成第一份完整练习稿
+ ；补写 Summary，检查引用和逻辑衔接\n本次环节：论文精
+ 读与写作。\n计划：每周7–9小时（包含另行安排的组会
+ ）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:03e73ac4-4d1c-4ae3-af79-57de89d120df@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270102T060000Z
+DTEND:20270102T080000Z
+SUMMARY:美赛备赛 W08｜图表与案例练习
+DESCRIPTION:本周成果：整合已有成果形成第一份完整练习稿
+ ；补写 Summary，检查引用和逻辑衔接\n本次环节：图表与
+ 案例练习。\n计划：每周7–9小时（包含另行安排的组会
+ ）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:081a42e3-09ac-46f9-bd61-5d4936c40229@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270103T060000Z
+DTEND:20270103T073000Z
+SUMMARY:美赛备赛 W08｜整合与修订
+DESCRIPTION:本周成果：整合已有成果形成第一份完整练习稿
+ ；补写 Summary，检查引用和逻辑衔接\n本次环节：整合与
+ 修订。\n计划：每周7–9小时（包含另行安排的组会）；
+ 本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:1dc9d67f-841e-461b-a3f2-b125d33e8923@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270106T124500Z
+DTEND:20270106T141500Z
+SUMMARY:美赛备赛 W09｜第一次小模拟 · 模型理解
+DESCRIPTION:本周成果：第一次累计 7 小时团队小模拟，替代
+ 四个学习时段；用一道历史题完成最小解题闭环与论文
+ 草稿\n本次环节：第一次小模拟 · 模型理解。\n计划：每
+ 周7–9小时（包含另行安排的组会）；本日程不包含组会
+ 。
+END:VEVENT
+BEGIN:VEVENT
+UID:990ab746-b7a1-4ea4-b44b-1dd2e157a60b@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270108T070000Z
+DTEND:20270108T090000Z
+SUMMARY:美赛备赛 W09｜第一次小模拟 · 论文精读与写作
+DESCRIPTION:本周成果：第一次累计 7 小时团队小模拟，替代
+ 四个学习时段；用一道历史题完成最小解题闭环与论文
+ 草稿\n本次环节：第一次小模拟 · 论文精读与写作。\n计
+ 划：每周7–9小时（包含另行安排的组会）；本日程不包
+ 含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:b781001b-d56b-4b2c-b585-8ef40c2d7f64@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270109T060000Z
+DTEND:20270109T080000Z
+SUMMARY:美赛备赛 W09｜第一次小模拟 · 图表与案例练习
+DESCRIPTION:本周成果：第一次累计 7 小时团队小模拟，替代
+ 四个学习时段；用一道历史题完成最小解题闭环与论文
+ 草稿\n本次环节：第一次小模拟 · 图表与案例练习。\n计
+ 划：每周7–9小时（包含另行安排的组会）；本日程不包
+ 含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:92110a24-af0b-40f0-b7f0-65f06294a345@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270110T060000Z
+DTEND:20270110T073000Z
+SUMMARY:美赛备赛 W09｜第一次小模拟 · 整合与修订
+DESCRIPTION:本周成果：第一次累计 7 小时团队小模拟，替代
+ 四个学习时段；用一道历史题完成最小解题闭环与论文
+ 草稿\n本次环节：第一次小模拟 · 整合与修订。\n计划：
+ 每周7–9小时（包含另行安排的组会）；本日程不包含组
+ 会。
+END:VEVENT
+BEGIN:VEVENT
+UID:31512889-7843-47d4-a4c9-69e9a18f16a7@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270113T124500Z
+DTEND:20270113T141500Z
+SUMMARY:美赛备赛 W10｜模型理解
+DESCRIPTION:本周成果：针对模拟缺口修订模板、图表和方法
+ 说明；精读第二篇论文的摘要与结果表达，改写自己的
+ 对应部分\n本次环节：模型理解。\n计划：每周7–9小时
+ （包含另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:cf9c18b8-e721-4afb-bd4f-82caafb06c2f@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270115T070000Z
+DTEND:20270115T090000Z
+SUMMARY:美赛备赛 W10｜论文精读与写作
+DESCRIPTION:本周成果：针对模拟缺口修订模板、图表和方法
+ 说明；精读第二篇论文的摘要与结果表达，改写自己的
+ 对应部分\n本次环节：论文精读与写作。\n计划：每周7–
+ 9小时（包含另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:ed1df588-bdca-479a-93a2-ba0befb5ca85@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270116T060000Z
+DTEND:20270116T080000Z
+SUMMARY:美赛备赛 W10｜图表与案例练习
+DESCRIPTION:本周成果：针对模拟缺口修订模板、图表和方法
+ 说明；精读第二篇论文的摘要与结果表达，改写自己的
+ 对应部分\n本次环节：图表与案例练习。\n计划：每周7–
+ 9小时（包含另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:845f783d-0647-4013-be4c-8493ac087202@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270117T060000Z
+DTEND:20270117T073000Z
+SUMMARY:美赛备赛 W10｜整合与修订
+DESCRIPTION:本周成果：针对模拟缺口修订模板、图表和方法
+ 说明；精读第二篇论文的摘要与结果表达，改写自己的
+ 对应部分\n本次环节：整合与修订。\n计划：每周7–9小
+ 时（包含另行安排的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:5ef64146-5d62-444a-a3d2-10cefcca01c4@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270120T124500Z
+DTEND:20270120T141500Z
+SUMMARY:美赛备赛 W11｜第二次小模拟 · 模型理解
+DESCRIPTION:本周成果：第二次累计 7 小时团队小模拟；完成
+ 可导出的报告、摘要、敏感性分析、引用与提交检查。
+ 该模拟不冒充完整比赛强度\n本次环节：第二次小模拟 ·
+  模型理解。\n计划：每周7–9小时（包含另行安排的组会
+ ）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:3734a623-1ae2-439e-8043-4759b7709f0c@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270122T070000Z
+DTEND:20270122T090000Z
+SUMMARY:美赛备赛 W11｜第二次小模拟 · 论文精读与写作
+DESCRIPTION:本周成果：第二次累计 7 小时团队小模拟；完成
+ 可导出的报告、摘要、敏感性分析、引用与提交检查。
+ 该模拟不冒充完整比赛强度\n本次环节：第二次小模拟 ·
+  论文精读与写作。\n计划：每周7–9小时（包含另行安排
+ 的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:3da18a45-52e7-447f-8aa0-251c376a443c@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270123T060000Z
+DTEND:20270123T080000Z
+SUMMARY:美赛备赛 W11｜第二次小模拟 · 图表与案例练习
+DESCRIPTION:本周成果：第二次累计 7 小时团队小模拟；完成
+ 可导出的报告、摘要、敏感性分析、引用与提交检查。
+ 该模拟不冒充完整比赛强度\n本次环节：第二次小模拟 ·
+  图表与案例练习。\n计划：每周7–9小时（包含另行安排
+ 的组会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:6ce04460-4d06-4139-b3f5-5e8cd9de2cda@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270124T060000Z
+DTEND:20270124T073000Z
+SUMMARY:美赛备赛 W11｜第二次小模拟 · 整合与修订
+DESCRIPTION:本周成果：第二次累计 7 小时团队小模拟；完成
+ 可导出的报告、摘要、敏感性分析、引用与提交检查。
+ 该模拟不冒充完整比赛强度\n本次环节：第二次小模拟 ·
+  整合与修订。\n计划：每周7–9小时（包含另行安排的组
+ 会）；本日程不包含组会。
+END:VEVENT
+BEGIN:VEVENT
+UID:edd4a887-3b5c-4d2b-9ec3-ecf4d8516fa1@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270125T110000Z
+DTEND:20270125T130000Z
+SUMMARY:美赛备赛 W12｜修复遗留问题
+DESCRIPTION:赛前收尾：修复遗留问题。检查模板、代码与论
+ 文备份、提交负责人及备用负责人。
+END:VEVENT
+BEGIN:VEVENT
+UID:be74d214-8a4c-46a3-a59a-21ab5c27bd6a@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270126T113000Z
+DTEND:20270126T133000Z
+SUMMARY:美赛备赛 W12｜检查模板与备份
+DESCRIPTION:赛前收尾：检查模板与备份。检查模板、代码与
+ 论文备份、提交负责人及备用负责人。
+END:VEVENT
+BEGIN:VEVENT
+UID:9a2a64cf-ad16-4fd8-be0f-ef55f2be8bc4@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270127T124500Z
+DTEND:20270127T141500Z
+SUMMARY:美赛备赛 W12｜核对规则与提交流程
+DESCRIPTION:赛前收尾：核对规则与提交流程。检查模板、代
+ 码与论文备份、提交负责人及备用负责人。
+END:VEVENT
+BEGIN:VEVENT
+UID:26aca580-c119-4f5c-9c65-51db4f9589df@mcm-prep
+DTSTAMP:20261108T160000Z
+DTSTART:20270128T120000Z
+DTEND:20270128T123000Z
+SUMMARY:美赛备赛 W12｜最终清单
+DESCRIPTION:赛前收尾：最终清单。检查模板、代码与论文备
+ 份、提交负责人及备用负责人。
+END:VEVENT
+END:VCALENDAR

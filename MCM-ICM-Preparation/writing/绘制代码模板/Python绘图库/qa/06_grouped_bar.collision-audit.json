@@ -1,0 +1,171 @@
+{
+  "pdf": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/figures/06_grouped_bar.pdf",
+  "auditable": true,
+  "verdict": "FIX BEFORE DELIVERY",
+  "page_count": 1,
+  "visible_text_box_count": 17,
+  "text_trace_count": 17,
+  "stroke_path_count": 52,
+  "filled_region_count": 46,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 3,
+    "warn": 3,
+    "contained_fill_overlays": 3,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "Model A",
+      "text_bbox": [
+        142.43063354492188,
+        6.5485310554504395,
+        184.77044677734375,
+        18.54853057861328
+      ],
+      "other_text": null,
+      "other_bbox": [
+        108.0,
+        -36.0,
+        252.0,
+        36.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        60
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "Model B",
+      "text_bbox": [
+        242.3743896484375,
+        6.5485310554504395,
+        284.7083435058594,
+        18.54853057861328
+      ],
+      "other_text": null,
+      "other_bbox": [
+        180.0,
+        -36.0,
+        324.0,
+        36.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        62
+      ]
+    },
+    {
+      "severity": "FAIL",
+      "kind": "text-stroke",
+      "page": 1,
+      "message": "Text is crossed by 1 stroked path(s)",
+      "text": "Model C",
+      "text_bbox": [
+        342.3025207519531,
+        6.5485310554504395,
+        384.636474609375,
+        18.54853057861328
+      ],
+      "other_text": null,
+      "other_bbox": [
+        287.3999938964844,
+        -0.5999984741210938,
+        360.6000061035156,
+        72.5999984741211
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        65
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 2 filled region(s)",
+      "text": "Model A",
+      "text_bbox": [
+        142.43063354492188,
+        6.5485310554504395,
+        184.77044677734375,
+        18.54853057861328
+      ],
+      "other_text": null,
+      "other_bbox": [
+        144.0,
+        -36.0,
+        324.0,
+        72.0
+      ],
+      "object_count": 2,
+      "object_indexes": [
+        59000,
+        62
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "Model B",
+      "text_bbox": [
+        242.3743896484375,
+        6.5485310554504395,
+        284.7083435058594,
+        18.54853057861328
+      ],
+      "other_text": null,
+      "other_bbox": [
+        108.0,
+        -36.0,
+        252.0,
+        36.0
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        60
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 2 filled region(s)",
+      "text": "Model C",
+      "text_bbox": [
+        342.3025207519531,
+        6.5485310554504395,
+        384.636474609375,
+        18.54853057861328
+      ],
+      "other_text": null,
+      "other_bbox": [
+        287.3999938964844,
+        -0.5999984741210938,
+        360.6000061035156,
+        72.5999984741211
+      ],
+      "object_count": 2,
+      "object_indexes": [
+        64000,
+        65
+      ]
+    }
+  ],
+  "source_sha256": "b1accb72c6296bbefaa504b193b447287dacc5eca69802d0a5ea4aa4ae9b16c2"
+}

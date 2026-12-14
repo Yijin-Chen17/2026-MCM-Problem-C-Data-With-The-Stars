@@ -1,0 +1,86 @@
+{
+  "library_version": "2.0.0",
+  "created_utc": "2026-11-14T14:34:31.996281+00:00",
+  "config_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/configs/24_network.json",
+  "data_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/data/edges.csv",
+  "data_sha256": "a9ce4def3c4dc20ffd96321c3c361af417a93e4c53db4d47d76106f178f26871",
+  "sheet": "edges",
+  "rows_read": 12,
+  "rows_excluded": 0,
+  "available_columns": [
+    "Source",
+    "Target",
+    "Weight"
+  ],
+  "resolved_fonts": [
+    "Times New Roman",
+    "DejaVu Serif"
+  ],
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "openpyxl": "3.1.5",
+    "networkx": "3.7"
+  },
+  "config": {
+    "kind": "network",
+    "input": "../data/edges.csv",
+    "sheet": "edges",
+    "columns": {
+      "source": "Source",
+      "target": "Target",
+      "weight": "Weight"
+    },
+    "options": {
+      "directed": false,
+      "seed": 42
+    },
+    "labels": {},
+    "output": "../figures/24_network",
+    "style": {
+      "width_cm": 16,
+      "height_cm": 12,
+      "font_size": 12,
+      "font_family": [
+        "Times New Roman",
+        "DejaVu Serif"
+      ],
+      "dpi": 300,
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "background": "white",
+      "transparent": false,
+      "title_enabled": false,
+      "title_size": 12
+    },
+    "display": {
+      "network": {
+        "node_size": 700.0,
+        "node_color": "#0072B2",
+        "node_edgecolor": "white",
+        "node_edgewidth": 1.0,
+        "labels": true,
+        "label_color": "white",
+        "label_size": 12,
+        "edge_color": "#9AA5B1",
+        "edge_width_min": 0.7,
+        "edge_width_max": 2.5,
+        "edge_alpha": 1.0,
+        "weight_labels": false,
+        "weight_format": ".2g"
+      }
+    }
+  },
+  "outputs": [
+    "24_network.pdf",
+    "24_network.svg",
+    "24_network.png"
+  ],
+  "note": "示例数据为模拟数据。替换后请自行在图注记录真实数据来源及区间含义。"
+}

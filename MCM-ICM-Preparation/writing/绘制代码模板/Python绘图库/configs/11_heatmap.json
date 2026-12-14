@@ -1,0 +1,53 @@
+{
+  "kind": "heatmap",
+  "input": "../data/comparison.csv",
+  "sheet": "comparison",
+  "columns": {
+    "row": "Scenario",
+    "ys": [
+      "Model_A",
+      "Model_B",
+      "Model_C"
+    ]
+  },
+  "options": {
+    "series_labels": [
+      "Model A",
+      "Model B",
+      "Model C"
+    ]
+  },
+  "labels": {
+    "x": "Model",
+    "y": "Scenario"
+  },
+  "output": "../figures/11_heatmap",
+  "style": {
+    "height_cm": 12
+  },
+  "display": {
+    "colorbar": {
+      "enabled": true,
+      "label": "Cost (CNY)",
+      "orientation": "vertical",
+      "position": "right"
+    },
+    "colormap": {
+      "name": "viridis",
+      "reverse": false,
+      "limits": [
+        400,
+        650
+      ]
+    },
+    "heatmap": {
+      "annotate": true,
+      "format": ".0f",
+      "text_color": "auto",
+      "edges": true,
+      "edgecolor": "white",
+      "edgewidth": 0.5,
+      "square": false
+    }
+  }
+}

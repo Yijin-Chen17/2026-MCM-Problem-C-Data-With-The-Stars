@@ -1,0 +1,14 @@
+Nature Figure Rendered Collision Audit
+pdf: /Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/figures/26_donut.pdf
+pages: 1
+visible text boxes: 6
+stroke paths: 8
+
+[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 1 filled region(s) — 'Total'
+  text bbox: (140.1641387939453, 156.9414520263672, 164.64451599121094, 168.9414520263672)
+[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 1 filled region(s) — '100'
+  text bbox: (143.3985137939453, 169.6504364013672, 161.3985137939453, 181.6504364013672)
+
+summary: 0 fail, 2 warn, 0 contained fill overlays, 0 contained image overlays
+verdict: REVIEW REQUIRED
+note: contained overlays can be intentional; WARN findings need final-size visual review

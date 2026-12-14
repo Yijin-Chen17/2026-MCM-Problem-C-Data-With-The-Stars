@@ -1,0 +1,13 @@
+﻿Source,Target,Weight
+A,B,2
+A,C,3
+B,D,2
+B,E,1
+C,E,4
+C,F,2
+D,G,3
+E,G,2
+F,H,1
+G,H,2
+G,I,3
+H,I,2

@@ -1,0 +1,22 @@
+Nature Figure Rendered Collision Audit
+pdf: /Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/figures/06_grouped_bar.pdf
+pages: 1
+visible text boxes: 17
+stroke paths: 52
+
+[FAIL] page 1 text-stroke: Text is crossed by 1 stroked path(s) — 'Model A'
+  text bbox: (142.43063354492188, 6.5485310554504395, 184.77044677734375, 18.54853057861328)
+[FAIL] page 1 text-stroke: Text is crossed by 1 stroked path(s) — 'Model B'
+  text bbox: (242.3743896484375, 6.5485310554504395, 284.7083435058594, 18.54853057861328)
+[FAIL] page 1 text-stroke: Text is crossed by 1 stroked path(s) — 'Model C'
+  text bbox: (342.3025207519531, 6.5485310554504395, 384.636474609375, 18.54853057861328)
+[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 2 filled region(s) — 'Model A'
+  text bbox: (142.43063354492188, 6.5485310554504395, 184.77044677734375, 18.54853057861328)
+[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 1 filled region(s) — 'Model B'
+  text bbox: (242.3743896484375, 6.5485310554504395, 284.7083435058594, 18.54853057861328)
+[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 2 filled region(s) — 'Model C'
+  text bbox: (342.3025207519531, 6.5485310554504395, 384.636474609375, 18.54853057861328)
+
+summary: 3 fail, 3 warn, 3 contained fill overlays, 0 contained image overlays
+verdict: FIX BEFORE DELIVERY
+note: contained overlays can be intentional; WARN findings need final-size visual review

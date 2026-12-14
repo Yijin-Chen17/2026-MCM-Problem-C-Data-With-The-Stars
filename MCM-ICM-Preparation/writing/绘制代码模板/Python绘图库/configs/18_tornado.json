@@ -1,0 +1,62 @@
+{
+  "kind": "tornado",
+  "input": "../data/sensitivity.csv",
+  "sheet": "sensitivity",
+  "columns": {
+    "parameter": "Parameter",
+    "low": "Low",
+    "high": "High"
+  },
+  "options": {
+    "baseline": 100
+  },
+  "labels": {
+    "x": "Change from baseline (unit)",
+    "y": "Parameter"
+  },
+  "output": "../figures/18_tornado",
+  "style": {
+    "height_cm": 12
+  },
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": false
+      },
+      "vertical": {
+        "enabled": true
+      }
+    },
+    "reference_lines": {
+      "vertical": []
+    },
+    "zero_line": {
+      "enabled": true,
+      "color": "#555555",
+      "linestyle": "--",
+      "linewidth": 1.1,
+      "label": "Zero change"
+    },
+    "legend": {
+      "enabled": true,
+      "position": "outside_top",
+      "columns": 1
+    },
+    "annotations": {
+      "enabled": false,
+      "format": ".1f"
+    },
+    "tornado": {
+      "height": 0.52,
+      "alpha": 1.0,
+      "fill_color": "#DDE5ED",
+      "edgecolor": "none",
+      "edgewidth": 0.0,
+      "low_marker": "o",
+      "high_marker": "s",
+      "point_area": 30.0,
+      "low_color": "#0072B2",
+      "high_color": "#D55E00"
+    }
+  }
+}

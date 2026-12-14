@@ -1,0 +1,66 @@
+{
+  "kind": "errorbar",
+  "input": "../data/intervals.csv",
+  "sheet": "intervals",
+  "columns": {
+    "category": "Model",
+    "value": "Estimate",
+    "lower": "Lower",
+    "upper": "Upper"
+  },
+  "options": {
+    "interval_label": "Illustrative 95% CI"
+  },
+  "labels": {
+    "x": "Model",
+    "y": "Score (point)"
+  },
+  "output": "../figures/13_errorbar",
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": true
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "reference_lines": {
+      "horizontal": []
+    },
+    "legend": {
+      "enabled": true,
+      "position": "outside_top",
+      "columns": 1
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "points": {
+      "area": 30,
+      "marker": "o",
+      "alpha": 0.8,
+      "edgecolor": "white",
+      "edgewidth": 0.35,
+      "enabled": true
+    },
+    "annotations": {
+      "enabled": false,
+      "format": ".1f"
+    },
+    "interval": {
+      "enabled": true,
+      "color": "auto",
+      "linewidth": 1.2,
+      "capsize": 4.0,
+      "capthick": 1.2
+    }
+  }
+}

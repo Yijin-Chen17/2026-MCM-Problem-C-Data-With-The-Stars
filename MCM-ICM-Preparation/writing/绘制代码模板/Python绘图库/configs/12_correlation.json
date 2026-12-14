@@ -1,0 +1,52 @@
+{
+  "kind": "correlation",
+  "input": "../data/correlation.csv",
+  "sheet": "correlation",
+  "columns": {
+    "ys": [
+      "Demand",
+      "Cost",
+      "Capacity",
+      "Delay"
+    ]
+  },
+  "options": {},
+  "labels": {
+    "x": "",
+    "y": ""
+  },
+  "output": "../figures/12_correlation",
+  "style": {
+    "height_cm": 14,
+    "font_size": 10
+  },
+  "display": {
+    "colorbar": {
+      "enabled": true,
+      "label": "Pearson r",
+      "orientation": "vertical",
+      "position": "right"
+    },
+    "colormap": {
+      "name": "RdBu_r",
+      "reverse": false,
+      "limits": [
+        -1,
+        1
+      ]
+    },
+    "heatmap": {
+      "annotate": true,
+      "format": ".2f",
+      "text_color": "auto",
+      "edges": true,
+      "edgecolor": "white",
+      "edgewidth": 0.5,
+      "square": true
+    },
+    "matrix": {
+      "triangle": "full",
+      "diagonal": true
+    }
+  }
+}

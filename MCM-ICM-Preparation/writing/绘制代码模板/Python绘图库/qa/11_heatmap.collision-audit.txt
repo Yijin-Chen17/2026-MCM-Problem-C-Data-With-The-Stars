@@ -1,0 +1,10 @@
+Nature Figure Rendered Collision Audit
+pdf: /Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/figures/11_heatmap.pdf
+pages: 1
+visible text boxes: 32
+stroke paths: 32
+
+
+summary: 0 fail, 0 warn, 15 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review

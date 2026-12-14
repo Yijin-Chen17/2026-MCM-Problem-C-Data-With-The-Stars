@@ -1,0 +1,127 @@
+{
+  "library_version": "2.0.0",
+  "created_utc": "2026-11-14T14:34:30.617902+00:00",
+  "config_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/configs/12_correlation.json",
+  "data_file": "/Users/3lalalala/Downloads/美赛备赛/writing/绘制代码模板/Python绘图库/data/correlation.csv",
+  "data_sha256": "9a45d41305f98bff71bcf731479a425f9d625c327319e594257325d207089d53",
+  "sheet": "correlation",
+  "rows_read": 90,
+  "rows_excluded": 0,
+  "available_columns": [
+    "Demand",
+    "Cost",
+    "Capacity",
+    "Delay"
+  ],
+  "resolved_fonts": [
+    "Times New Roman",
+    "DejaVu Serif"
+  ],
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "openpyxl": "3.1.5",
+    "networkx": "3.7"
+  },
+  "config": {
+    "kind": "correlation",
+    "input": "../data/correlation.csv",
+    "sheet": "correlation",
+    "columns": {
+      "ys": [
+        "Demand",
+        "Cost",
+        "Capacity",
+        "Delay"
+      ]
+    },
+    "options": {},
+    "labels": {
+      "x": "",
+      "y": ""
+    },
+    "output": "../figures/12_correlation",
+    "style": {
+      "width_cm": 16,
+      "height_cm": 14,
+      "font_size": 10,
+      "font_family": [
+        "Times New Roman",
+        "DejaVu Serif"
+      ],
+      "dpi": 300,
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "background": "white",
+      "transparent": false,
+      "title_enabled": false,
+      "title_size": 12
+    },
+    "display": {
+      "axes": {
+        "x": {
+          "label_size": 10,
+          "label_pad": 4,
+          "tick_size": 10,
+          "tick_pad": 3.5,
+          "rotation": 0,
+          "tick_labels": null
+        },
+        "y": {
+          "label_size": 10,
+          "label_pad": 4,
+          "tick_size": 10,
+          "tick_pad": 3.5,
+          "rotation": 0,
+          "tick_labels": null
+        }
+      },
+      "colorbar": {
+        "enabled": true,
+        "label": "Pearson r",
+        "orientation": "vertical",
+        "position": "right",
+        "shrink": 1.0,
+        "fraction": 0.05,
+        "pad": 0.03,
+        "ticks": null,
+        "format": null,
+        "font_size": 10
+      },
+      "colormap": {
+        "name": "RdBu_r",
+        "reverse": false,
+        "limits": [
+          -1,
+          1
+        ]
+      },
+      "heatmap": {
+        "annotate": true,
+        "format": ".2f",
+        "font_size": 10,
+        "text_color": "auto",
+        "edges": true,
+        "edgecolor": "white",
+        "edgewidth": 0.5,
+        "square": true
+      },
+      "matrix": {
+        "triangle": "full",
+        "diagonal": true
+      }
+    }
+  },
+  "outputs": [
+    "12_correlation.pdf",
+    "12_correlation.svg",
+    "12_correlation.png"
+  ],
+  "note": "示例数据为模拟数据。替换后请自行在图注记录真实数据来源及区间含义。"
+}

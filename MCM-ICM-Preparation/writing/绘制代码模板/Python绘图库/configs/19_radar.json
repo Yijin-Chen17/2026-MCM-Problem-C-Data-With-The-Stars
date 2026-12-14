@@ -1,0 +1,78 @@
+{
+  "kind": "radar",
+  "input": "../data/radar.csv",
+  "sheet": "radar",
+  "columns": {
+    "metric": "Metric",
+    "ys": [
+      "Model_A",
+      "Model_B"
+    ]
+  },
+  "options": {
+    "series_labels": [
+      "Model A",
+      "Model B"
+    ]
+  },
+  "labels": {},
+  "output": "../figures/19_radar",
+  "style": {
+    "height_cm": 14
+  },
+  "display": {
+    "legend": {
+      "enabled": true,
+      "position": "outside_top",
+      "columns": 2
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "line": {
+      "enabled": true,
+      "linewidth": 1.2,
+      "linestyle": "-",
+      "alpha": 1.0
+    },
+    "markers": {
+      "enabled": true,
+      "marker": "o",
+      "size": 3,
+      "edgecolor": "none",
+      "edgewidth": 0.0,
+      "every": 1
+    },
+    "fill": {
+      "enabled": true,
+      "alpha": 0.06,
+      "edgecolor": "none",
+      "linewidth": 0.0
+    },
+    "radar": {
+      "rings": true,
+      "spokes": true,
+      "step": 0.25,
+      "label_pad": 17.0,
+      "scale_label": true,
+      "thresholds": []
+    },
+    "series": {
+      "Model_A": {
+        "linestyle": "-",
+        "marker": "o"
+      },
+      "Model_B": {
+        "linestyle": "--",
+        "marker": "s"
+      }
+    }
+  }
+}

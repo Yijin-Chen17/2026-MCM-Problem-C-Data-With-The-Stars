@@ -1,0 +1,62 @@
+{
+  "kind": "scatter",
+  "input": "../data/scatter.csv",
+  "sheet": "scatter",
+  "columns": {
+    "x": "X",
+    "y": "Y",
+    "group": "Group"
+  },
+  "options": {},
+  "labels": {
+    "x": "Input (unit)",
+    "y": "Response (unit)"
+  },
+  "output": "../figures/03_scatter",
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": false
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "reference_lines": {
+      "horizontal": [],
+      "vertical": []
+    },
+    "identity_line": {
+      "enabled": false,
+      "color": "#555555",
+      "linestyle": "--",
+      "linewidth": 1.1,
+      "label": "Equal values"
+    },
+    "legend": {
+      "enabled": true,
+      "position": "outside_top",
+      "columns": 1
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "points": {
+      "area": 30,
+      "marker": "o",
+      "alpha": 0.8,
+      "edgecolor": "white",
+      "edgewidth": 0.35
+    },
+    "annotations": {
+      "enabled": false
+    }
+  }
+}

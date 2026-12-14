@@ -1,0 +1,77 @@
+{
+  "kind": "line",
+  "input": "../data/timeseries.csv",
+  "sheet": "timeseries",
+  "columns": {
+    "x": "Time",
+    "ys": [
+      "Model_A",
+      "Model_B"
+    ]
+  },
+  "options": {
+    "series_labels": [
+      "Model C",
+      "Model S"
+    ],
+    "sort": true
+  },
+  "labels": {
+    "x": "Time (day)",
+    "y": "Output (unit)"
+  },
+  "output": "../figures/01_line",
+  "display": {
+    "grid": {
+      "horizontal": {
+        "enabled": true
+      },
+      "vertical": {
+        "enabled": false
+      }
+    },
+    "reference_lines": {
+      "horizontal": [],
+      "vertical": []
+    },
+    "legend": {
+      "enabled": true,
+      "position": "outside_top",
+      "columns": 2
+    },
+    "colors": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#332288",
+      "#666666"
+    ],
+    "line": {
+      "enabled": true,
+      "linewidth": 1.2,
+      "linestyle": "-",
+      "alpha": 1.0
+    },
+    "markers": {
+      "enabled": true,
+      "marker": "o",
+      "size": 5,
+      "edgecolor": "none",
+      "edgewidth": 0.0,
+      "every": 1
+    },
+    "series": {
+      "Model_A": {
+        "linestyle": "-",
+        "marker": "o"
+      },
+      "Model_B": {
+        "linestyle": "--",
+        "marker": "s"
+      }
+    }
+  }
+}

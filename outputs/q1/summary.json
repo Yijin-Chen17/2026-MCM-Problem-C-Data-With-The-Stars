@@ -1,0 +1,34 @@
+{
+  "device": "cpu",
+  "torch": "2.13.0",
+  "seed": 2026,
+  "draws": 100000,
+  "batch_size": 25000,
+  "weeks": 335,
+  "rows": 2778,
+  "entropy_bins": 20,
+  "observed_eliminations": 298,
+  "observed_elimination_weeks": 264,
+  "is_mc": {
+    "status_counts": {
+      "conditioned": 228,
+      "prior_only": 105,
+      "no_vote": 2
+    },
+    "mean_prior_compatible_probability": 0.23948379966655273,
+    "compatible": 228,
+    "evaluated": 228,
+    "consistency": 1.0
+  },
+  "bayes": {
+    "status_counts": {
+      "conditioned": 228,
+      "prior_only": 105,
+      "no_vote": 2
+    },
+    "mean_prior_compatible_probability": 0.258165079495614,
+    "compatible": 228,
+    "evaluated": 228,
+    "consistency": 1.0
+  }
+}

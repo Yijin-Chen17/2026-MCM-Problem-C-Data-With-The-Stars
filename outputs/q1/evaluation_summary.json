@@ -1,0 +1,70 @@
+{
+  "entropy_bins": 20,
+  "observed_elimination_weeks": 264,
+  "models": {
+    "is_mc": {
+      "evaluated": 228,
+      "consistent": 228,
+      "consistency": 1.0,
+      "diagnostic_disagreements": 0,
+      "rules": {
+        "percentage / bottom_1": {
+          "evaluated": 167,
+          "consistent": 167
+        },
+        "percentage / bottom_2": {
+          "evaluated": 2,
+          "consistent": 2
+        },
+        "percentage / judges_save": {
+          "evaluated": 3,
+          "consistent": 3
+        },
+        "rank / bottom_1": {
+          "evaluated": 30,
+          "consistent": 30
+        },
+        "rank / judges_save": {
+          "evaluated": 26,
+          "consistent": 26
+        }
+      },
+      "conditioned_contestant_weeks": 1915,
+      "mean_entropy_bits": 2.4327185741992716,
+      "mean_certainty": 0.4371219231812155,
+      "median_certainty": 0.4169308824576367
+    },
+    "bayes": {
+      "evaluated": 228,
+      "consistent": 228,
+      "consistency": 1.0,
+      "diagnostic_disagreements": 0,
+      "rules": {
+        "percentage / bottom_1": {
+          "evaluated": 167,
+          "consistent": 167
+        },
+        "percentage / bottom_2": {
+          "evaluated": 2,
+          "consistent": 2
+        },
+        "percentage / judges_save": {
+          "evaluated": 3,
+          "consistent": 3
+        },
+        "rank / bottom_1": {
+          "evaluated": 30,
+          "consistent": 30
+        },
+        "rank / judges_save": {
+          "evaluated": 26,
+          "consistent": 26
+        }
+      },
+      "conditioned_contestant_weeks": 1915,
+      "mean_entropy_bits": 2.4354858223305857,
+      "mean_certainty": 0.4364816422532223,
+      "median_certainty": 0.4106536634426482
+    }
+  }
+}

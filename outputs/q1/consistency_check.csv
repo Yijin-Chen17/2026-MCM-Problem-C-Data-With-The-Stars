@@ -1,0 +1,336 @@
+season,week,announcement_week,score_weeks,scoring_method,rule,actual_eliminated,skip_reason,is_mc_status,is_mc_replayed_candidates,is_mc_consistent,is_mc_agrees_with_diagnostics,bayes_status,bayes_replayed_candidates,bayes_consistent,bayes_agrees_with_diagnostics
+1,1,2,2,rank,bottom_1,Trista Sutter,,conditioned,Trista Sutter,1,1,conditioned,Trista Sutter,1,1
+1,2,3,3,rank,bottom_1,Evander Holyfield,,conditioned,Evander Holyfield,1,1,conditioned,Evander Holyfield,1,1
+1,3,4,4,rank,bottom_1,Rachel Hunter,,conditioned,Rachel Hunter,1,1,conditioned,Rachel Hunter,1,1
+1,4,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+1,5,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+1,6,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+2,1,1,1,rank,bottom_1,Kenny Mayne,,conditioned,Kenny Mayne,1,1,conditioned,Kenny Mayne,1,1
+2,2,2,2,rank,bottom_1,Tatum O'Neal,,conditioned,Tatum O'Neal,1,1,conditioned,Tatum O'Neal,1,1
+2,3,3,3,rank,bottom_1,Giselle Fernandez,,conditioned,Giselle Fernandez,1,1,conditioned,Giselle Fernandez,1,1
+2,4,4,4,rank,bottom_1,Master P,,conditioned,Master P,1,1,conditioned,Master P,1,1
+2,5,5,5,rank,bottom_1,Tia Carrere,,conditioned,Tia Carrere,1,1,conditioned,Tia Carrere,1,1
+2,6,6,6,rank,bottom_1,George Hamilton,,conditioned,George Hamilton,1,1,conditioned,George Hamilton,1,1
+2,7,7,7,rank,bottom_1,Lisa Rinna,,conditioned,Lisa Rinna,1,1,conditioned,Lisa Rinna,1,1
+2,8,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+3,1,1,1,percentage,bottom_1,Tucker Carlson,,conditioned,Tucker Carlson,1,1,conditioned,Tucker Carlson,1,1
+3,2,2,2,percentage,bottom_1,Shanna Moakler,,conditioned,Shanna Moakler,1,1,conditioned,Shanna Moakler,1,1
+3,3,3,3,percentage,bottom_1,Harry Hamlin,,conditioned,Harry Hamlin,1,1,conditioned,Harry Hamlin,1,1
+3,4,4,4,percentage,bottom_1,Vivica A. Fox,,conditioned,Vivica A. Fox,1,1,conditioned,Vivica A. Fox,1,1
+3,5,5,5,percentage,bottom_1,Willa Ford,,conditioned,Willa Ford,1,1,conditioned,Willa Ford,1,1
+3,6,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+3,7,7,6+7,percentage,bottom_1,Jerry Springer,,conditioned,Jerry Springer,1,1,conditioned,Jerry Springer,1,1
+3,8,8,8,percentage,bottom_1,Monique Coleman,,conditioned,Monique Coleman,1,1,conditioned,Monique Coleman,1,1
+3,9,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+3,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+4,1,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+4,2,2,2,percentage,bottom_1,Paulina Porizkova,,conditioned,Paulina Porizkova,1,1,conditioned,Paulina Porizkova,1,1
+4,3,3,3,percentage,bottom_1,Shandi Finnessey,,conditioned,Shandi Finnessey,1,1,conditioned,Shandi Finnessey,1,1
+4,4,4,4,percentage,bottom_1,Leeza Gibbons,,conditioned,Leeza Gibbons,1,1,conditioned,Leeza Gibbons,1,1
+4,5,5,5,percentage,bottom_1,Clyde Drexler,,conditioned,Clyde Drexler,1,1,conditioned,Clyde Drexler,1,1
+4,6,6,6,percentage,bottom_1,Heather Mills,,conditioned,Heather Mills,1,1,conditioned,Heather Mills,1,1
+4,7,7,7,percentage,bottom_1,John Ratzenberger,,conditioned,John Ratzenberger,1,1,conditioned,John Ratzenberger,1,1
+4,8,8,8,percentage,bottom_1,Billy Ray Cyrus,,conditioned,Billy Ray Cyrus,1,1,conditioned,Billy Ray Cyrus,1,1
+4,9,9,9,percentage,bottom_1,Ian Ziering,,conditioned,Ian Ziering,1,1,conditioned,Ian Ziering,1,1
+4,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+5,1,1,1,percentage,bottom_1,Josie Maran,,conditioned,Josie Maran,1,1,conditioned,Josie Maran,1,1
+5,2,2,2,percentage,bottom_1,Albert Reed,,conditioned,Albert Reed,1,1,conditioned,Albert Reed,1,1
+5,3,3,3,percentage,bottom_1,Wayne Newton,,conditioned,Wayne Newton,1,1,conditioned,Wayne Newton,1,1
+5,4,4,4,percentage,bottom_1,Floyd Mayweather Jr. ,,conditioned,Floyd Mayweather Jr. ,1,1,conditioned,Floyd Mayweather Jr. ,1,1
+5,5,5,5,percentage,bottom_1,Mark Cuban,,conditioned,Mark Cuban,1,1,conditioned,Mark Cuban,1,1
+5,6,6,6,percentage,bottom_1,Sabrina Bryan,,conditioned,Sabrina Bryan,1,1,conditioned,Sabrina Bryan,1,1
+5,7,7,7,percentage,bottom_1,Jane Seymour,,conditioned,Jane Seymour,1,1,conditioned,Jane Seymour,1,1
+5,8,8,8,percentage,bottom_1,Cameron Mathison,,conditioned,Cameron Mathison,1,1,conditioned,Cameron Mathison,1,1
+5,9,9,9,percentage,bottom_1,Jennie Garth,,conditioned,Jennie Garth,1,1,conditioned,Jennie Garth,1,1
+5,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+6,1,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+6,2,2,,percentage,,Monica Seles | Penn Jillette,multiple_eliminations,prior_only,,,,prior_only,,,
+6,3,3,3,percentage,bottom_1,Steve Guttenberg,,conditioned,Steve Guttenberg,1,1,conditioned,Steve Guttenberg,1,1
+6,4,4,4,percentage,bottom_1,Adam Carolla,,conditioned,Adam Carolla,1,1,conditioned,Adam Carolla,1,1
+6,5,5,5,percentage,bottom_1,Priscilla Presley,,conditioned,Priscilla Presley,1,1,conditioned,Priscilla Presley,1,1
+6,6,6,6,percentage,bottom_1,Marlee Matlin,,conditioned,Marlee Matlin,1,1,conditioned,Marlee Matlin,1,1
+6,7,7,7,percentage,bottom_1,Shannon Elizabeth,,conditioned,Shannon Elizabeth,1,1,conditioned,Shannon Elizabeth,1,1
+6,8,8,8,percentage,bottom_1,Mario,,conditioned,Mario,1,1,conditioned,Mario,1,1
+6,9,9,9,percentage,bottom_1,Marissa Jaret Winokur,,conditioned,Marissa Jaret Winokur,1,1,conditioned,Marissa Jaret Winokur,1,1
+6,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+7,1,1,,percentage,,Jeffrey Ross | Ted McGinley,multiple_eliminations,prior_only,,,,prior_only,,,
+7,2,2,2,percentage,bottom_1,Kim Kardashian,,conditioned,Kim Kardashian,1,1,conditioned,Kim Kardashian,1,1
+7,3,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+7,4,4,3+4,percentage,bottom_1,Rocco DiSpirito,,conditioned,Rocco DiSpirito,1,1,conditioned,Rocco DiSpirito,1,1
+7,5,5,5,percentage,bottom_1,Toni Braxton,,conditioned,Toni Braxton,1,1,conditioned,Toni Braxton,1,1
+7,6,6,6,percentage,bottom_1,Cloris Leachman,,conditioned,Cloris Leachman,1,1,conditioned,Cloris Leachman,1,1
+7,7,7,7,percentage,bottom_1,Susan Lucci,,conditioned,Susan Lucci,1,1,conditioned,Susan Lucci,1,1
+7,8,8,8,percentage,bottom_1,Maurice Greene,,conditioned,Maurice Greene,1,1,conditioned,Maurice Greene,1,1
+7,9,9,9,percentage,bottom_1,Cody Linley,,conditioned,Cody Linley,1,1,conditioned,Cody Linley,1,1
+7,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+8,1,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+8,2,2,,percentage,,Belinda Carlisle,pooled_dance_off,prior_only,,,,prior_only,,,
+8,3,3,,percentage,,Denise Richards,possible_dance_off,prior_only,,,,prior_only,,,
+8,4,4,,percentage,,Holly Madison | Steve Wozniak,multiple_eliminations,prior_only,,,,prior_only,,,
+8,5,5,5,percentage,bottom_1,David Alan Grier,,conditioned,David Alan Grier,1,1,conditioned,David Alan Grier,1,1
+8,6,6,6,percentage,bottom_1,Steve-O,,conditioned,Steve-O,1,1,conditioned,Steve-O,1,1
+8,7,7,7,percentage,bottom_1,Lawrence Taylor,,conditioned,Lawrence Taylor,1,1,conditioned,Lawrence Taylor,1,1
+8,8,8,8,percentage,bottom_1,Chuck Wicks,,conditioned,Chuck Wicks,1,1,conditioned,Chuck Wicks,1,1
+8,9,9,9,percentage,bottom_1,Lil' Kim,,conditioned,Lil' Kim,1,1,conditioned,Lil' Kim,1,1
+8,10,10,10,percentage,bottom_1,Ty Murray,,conditioned,Ty Murray,1,1,conditioned,Ty Murray,1,1
+8,11,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+9,1,1,,percentage,,Ashley Hamiliton | Macy Gray,multiple_eliminations,prior_only,,,,prior_only,,,
+9,2,2,2,percentage,bottom_1,Kathy Ireland,,conditioned,Kathy Ireland,1,1,conditioned,Kathy Ireland,1,1
+9,3,3,3,percentage,bottom_1,Debi Mazar,,conditioned,Debi Mazar,1,1,conditioned,Debi Mazar,1,1
+9,4,4,4,percentage,bottom_1,Chuck Liddell,,conditioned,Chuck Liddell,1,1,conditioned,Chuck Liddell,1,1
+9,5,5,5,percentage,bottom_1,Natalie Coughlin,,conditioned,Natalie Coughlin,1,1,conditioned,Natalie Coughlin,1,1
+9,6,6,,percentage,,Louie Vito | Melissa Joan Hart,multiple_eliminations,prior_only,,,,prior_only,,,
+9,7,7,,percentage,,Mark Dacascos | Michael Irvin,multiple_eliminations,prior_only,,,,prior_only,,,
+9,8,8,8,percentage,bottom_1,Aaron Carter,,conditioned,Aaron Carter,1,1,conditioned,Aaron Carter,1,1
+9,9,9,9,percentage,bottom_1,Joanna Krupa,,conditioned,Joanna Krupa,1,1,conditioned,Joanna Krupa,1,1
+9,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+10,1,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+10,2,2,1+2,percentage,bottom_1,Shannen Doherty,,conditioned,Shannen Doherty,1,1,conditioned,Shannen Doherty,1,1
+10,3,3,3,percentage,bottom_1,Buzz Aldrin,,conditioned,Buzz Aldrin,1,1,conditioned,Buzz Aldrin,1,1
+10,4,4,4,percentage,bottom_1,Aiden Turner,,conditioned,Aiden Turner,1,1,conditioned,Aiden Turner,1,1
+10,5,5,5,percentage,bottom_1,Kate Gosselin,,conditioned,Kate Gosselin,1,1,conditioned,Kate Gosselin,1,1
+10,6,6,6,percentage,bottom_1,Jake Pavelka,,conditioned,Jake Pavelka,1,1,conditioned,Jake Pavelka,1,1
+10,7,7,7,percentage,bottom_1,Pamela Anderson,,conditioned,Pamela Anderson,1,1,conditioned,Pamela Anderson,1,1
+10,8,8,8,percentage,bottom_1,Niecy Nash,,conditioned,Niecy Nash,1,1,conditioned,Niecy Nash,1,1
+10,9,9,9,percentage,bottom_1,Chad Ochocinco,,conditioned,Chad Ochocinco,1,1,conditioned,Chad Ochocinco,1,1
+10,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+11,1,1,1,percentage,bottom_1,David Hasselhoff,,conditioned,David Hasselhoff,1,1,conditioned,David Hasselhoff,1,1
+11,2,2,2,percentage,bottom_1,Michael Bolton,,conditioned,Michael Bolton,1,1,conditioned,Michael Bolton,1,1
+11,3,3,3,percentage,bottom_1,Margaret Cho,,conditioned,Margaret Cho,1,1,conditioned,Margaret Cho,1,1
+11,4,4,4,percentage,bottom_1,The Situation,,conditioned,The Situation,1,1,conditioned,The Situation,1,1
+11,5,5,5,percentage,bottom_1,Florence Henderson,,conditioned,Florence Henderson,1,1,conditioned,Florence Henderson,1,1
+11,6,6,6,percentage,bottom_1,Audrina Patridge,,conditioned,Audrina Patridge,1,1,conditioned,Audrina Patridge,1,1
+11,7,7,7,percentage,bottom_1,Rick Fox,,conditioned,Rick Fox,1,1,conditioned,Rick Fox,1,1
+11,8,8,8,percentage,bottom_1,Kurt Warner,,conditioned,Kurt Warner,1,1,conditioned,Kurt Warner,1,1
+11,9,9,9,percentage,bottom_1,Brandy,,conditioned,Brandy,1,1,conditioned,Brandy,1,1
+11,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+12,1,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+12,2,2,2,percentage,bottom_1,Mike Catherwood,,conditioned,Mike Catherwood,1,1,conditioned,Mike Catherwood,1,1
+12,3,3,3,percentage,bottom_1,Wendy Williams,,conditioned,Wendy Williams,1,1,conditioned,Wendy Williams,1,1
+12,4,4,4,percentage,bottom_1,Sugar Ray Leonard,,conditioned,Sugar Ray Leonard,1,1,conditioned,Sugar Ray Leonard,1,1
+12,5,5,5,percentage,bottom_1,Petra Nemcova,,conditioned,Petra Nemcova,1,1,conditioned,Petra Nemcova,1,1
+12,6,6,6,percentage,bottom_1,Chris Jericho,,conditioned,Chris Jericho,1,1,conditioned,Chris Jericho,1,1
+12,7,7,7,percentage,bottom_1,Kendra Wilkinson,,conditioned,Kendra Wilkinson,1,1,conditioned,Kendra Wilkinson,1,1
+12,8,8,8,percentage,bottom_1,Romeo,,conditioned,Romeo,1,1,conditioned,Romeo,1,1
+12,9,9,9,percentage,bottom_1,Ralph Macchio,,conditioned,Ralph Macchio,1,1,conditioned,Ralph Macchio,1,1
+12,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+13,1,1,1,percentage,bottom_1,Metta World Peace (Ron),,conditioned,Metta World Peace (Ron),1,1,conditioned,Metta World Peace (Ron),1,1
+13,2,2,2,percentage,bottom_1,Elisabetta Canalis,,conditioned,Elisabetta Canalis,1,1,conditioned,Elisabetta Canalis,1,1
+13,3,3,3,percentage,bottom_1,Kristin Cavallari,,conditioned,Kristin Cavallari,1,1,conditioned,Kristin Cavallari,1,1
+13,4,4,4,percentage,bottom_1,Chynna Phillips,,conditioned,Chynna Phillips,1,1,conditioned,Chynna Phillips,1,1
+13,5,5,5,percentage,bottom_1,Carson Kressley,,conditioned,Carson Kressley,1,1,conditioned,Carson Kressley,1,1
+13,6,6,6,percentage,bottom_1,Chaz Bono,,conditioned,Chaz Bono,1,1,conditioned,Chaz Bono,1,1
+13,7,7,7,percentage,bottom_1,David Arquette,,conditioned,David Arquette,1,1,conditioned,David Arquette,1,1
+13,8,8,8,percentage,bottom_1,Nancy Grace,,conditioned,Nancy Grace,1,1,conditioned,Nancy Grace,1,1
+13,9,9,9,percentage,bottom_1,Hope Solo,,conditioned,Hope Solo,1,1,conditioned,Hope Solo,1,1
+13,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+14,1,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+14,2,2,1+2,percentage,bottom_1,Martina Navratilova,,conditioned,Martina Navratilova,1,1,conditioned,Martina Navratilova,1,1
+14,3,3,3,percentage,bottom_1,Jack Wagner,,conditioned,Jack Wagner,1,1,conditioned,Jack Wagner,1,1
+14,4,4,4,percentage,bottom_1,Sherri Sheperd,,conditioned,Sherri Sheperd,1,1,conditioned,Sherri Sheperd,1,1
+14,5,5,5,percentage,judges_save,Gavin DeGraw,,conditioned,Gavin DeGraw | Melissa Gilbert,1,1,conditioned,Gavin DeGraw | Melissa Gilbert,1,1
+14,6,6,6,percentage,judges_save,Gladys Knight,,conditioned,Gladys Knight | Roshon Fegan,1,1,conditioned,Gladys Knight | Roshon Fegan,1,1
+14,7,7,7,percentage,judges_save,Jaleel White,,conditioned,Jaleel White | Melissa Gilbert,1,1,conditioned,Jaleel White | Katherine Jenkins,1,1
+14,8,8,,percentage,,Melissa Gilbert | Roshon Fegan,multiple_eliminations,prior_only,,,,prior_only,,,
+14,9,9,9,percentage,bottom_1,Maria Menounos,,conditioned,Maria Menounos,1,1,conditioned,Maria Menounos,1,1
+14,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+15,1,1,1,percentage,bottom_1,Pamela Anderson,,conditioned,Pamela Anderson,1,1,conditioned,Pamela Anderson,1,1
+15,2,2,2,percentage,bottom_1,Joey Fatone,,conditioned,Joey Fatone,1,1,conditioned,Joey Fatone,1,1
+15,3,3,,percentage,,Drew Lachey | Helio Castroneves,multiple_eliminations,prior_only,,,,prior_only,,,
+15,4,4,4,percentage,bottom_1,Bristol Palin,,conditioned,Bristol Palin,1,1,conditioned,Bristol Palin,1,1
+15,5,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+15,6,6,6,percentage,bottom_1,Sabrina Bryan,,conditioned,Sabrina Bryan,1,1,conditioned,Sabrina Bryan,1,1
+15,7,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+15,8,8,,percentage,,Gilles Marini | Kirstie Alley,multiple_eliminations,prior_only,,,,prior_only,,,
+15,9,9,,percentage,,Apolo Anton Ohno | Emmitt Smith,multiple_eliminations,prior_only,,,,prior_only,,,
+15,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+16,1,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+16,2,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+16,3,3,3,percentage,bottom_1,Wynonna Judd,,conditioned,Wynonna Judd,1,1,conditioned,Wynonna Judd,1,1
+16,4,4,4,percentage,bottom_1,Lisa Vanderpump,,conditioned,Lisa Vanderpump,1,1,conditioned,Lisa Vanderpump,1,1
+16,5,5,5,percentage,bottom_1,D. L. Hughley,,conditioned,D. L. Hughley,1,1,conditioned,D. L. Hughley,1,1
+16,6,6,6,percentage,bottom_1,Victor Ortiz,,conditioned,Victor Ortiz,1,1,conditioned,Victor Ortiz,1,1
+16,7,7,7,percentage,bottom_1,Andy Dick,,conditioned,Andy Dick,1,1,conditioned,Andy Dick,1,1
+16,8,8,8,percentage,bottom_1,Sean Lowe,,conditioned,Sean Lowe,1,1,conditioned,Sean Lowe,1,1
+16,9,9,9,percentage,bottom_1,Ingo Rademacher,,conditioned,Ingo Rademacher,1,1,conditioned,Ingo Rademacher,1,1
+16,10,10,10,percentage,bottom_1,Alexandra Raisman,,conditioned,Alexandra Raisman,1,1,conditioned,Alexandra Raisman,1,1
+17,1,2,2,percentage,bottom_1,Keyshawn Johnson,,conditioned,Keyshawn Johnson,1,1,conditioned,Keyshawn Johnson,1,1
+17,2,3,3,percentage,bottom_1,Bill Nye,,conditioned,Bill Nye,1,1,conditioned,Bill Nye,1,1
+17,3,4,4,percentage,bottom_1,Valerie Harper,,conditioned,Valerie Harper,1,1,conditioned,Valerie Harper,1,1
+17,4,5,5,percentage,bottom_1,Christina Milian,,conditioned,Christina Milian,1,1,conditioned,Christina Milian,1,1
+17,5,,,percentage,,,invalid_vote_window,prior_only,,,,prior_only,,,
+17,6,7,,percentage,,"Nicole ""Snooki"" Polizzi",unclear_carry,prior_only,,,,prior_only,,,
+17,7,8,8,percentage,bottom_1,Brant Daugherty,,conditioned,Brant Daugherty,1,1,conditioned,Brant Daugherty,1,1
+17,8,9,9,percentage,bottom_1,Elizabeth Berkley Lauren,,conditioned,Elizabeth Berkley Lauren,1,1,conditioned,Elizabeth Berkley Lauren,1,1
+17,9,10,10,percentage,bottom_1,Leah Remini,,conditioned,Leah Remini,1,1,conditioned,Leah Remini,1,1
+17,10,11,11,percentage,bottom_1,Bill Engvall,,conditioned,Bill Engvall,1,1,conditioned,Bill Engvall,1,1
+17,11,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+18,1,2,1,percentage,bottom_2,Diana Nyad | Sean Avery,,conditioned,Diana Nyad | Sean Avery,1,1,conditioned,Diana Nyad | Sean Avery,1,1
+18,2,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+18,3,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+18,4,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+18,5,5,5,percentage,bottom_1,Cody Simpson,,conditioned,Cody Simpson,1,1,conditioned,Cody Simpson,1,1
+18,6,6,6,percentage,bottom_1,Drew Carey,,conditioned,Drew Carey,1,1,conditioned,Drew Carey,1,1
+18,7,7,7,percentage,bottom_1,NeNe Leakes,,conditioned,NeNe Leakes,1,1,conditioned,NeNe Leakes,1,1
+18,8,8,8,percentage,bottom_1,Danica McKellar,,conditioned,Danica McKellar,1,1,conditioned,Danica McKellar,1,1
+18,9,9,9,percentage,bottom_1,Charlie White,,conditioned,Charlie White,1,1,conditioned,Charlie White,1,1
+18,10,10,10,percentage,bottom_1,James Maslow,,conditioned,James Maslow,1,1,conditioned,James Maslow,1,1
+19,1,1,1,percentage,bottom_1,Lolo Jones,,conditioned,Lolo Jones,1,1,conditioned,Lolo Jones,1,1
+19,2,2,2,percentage,bottom_1,Tavis Smiley,,conditioned,Tavis Smiley,1,1,conditioned,Tavis Smiley,1,1
+19,3,3,3,percentage,bottom_1,Randy Couture,,conditioned,Randy Couture,1,1,conditioned,Randy Couture,1,1
+19,4,4,4,percentage,bottom_1,Betsey Johnson,,conditioned,Betsey Johnson,1,1,conditioned,Betsey Johnson,1,1
+19,5,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+19,6,6,6,percentage,bottom_1,Jonathan Bennett,,conditioned,Jonathan Bennett,1,1,conditioned,Jonathan Bennett,1,1
+19,7,7,7,percentage,bottom_1,Antonio Sabato Jr.,,conditioned,Antonio Sabato Jr.,1,1,conditioned,Antonio Sabato Jr.,1,1
+19,8,8,8,percentage,bottom_1,Michael Waltrip,,conditioned,Michael Waltrip,1,1,conditioned,Michael Waltrip,1,1
+19,9,9,9,percentage,bottom_1,Lea Thompson,,conditioned,Lea Thompson,1,1,conditioned,Lea Thompson,1,1
+19,10,10,10,percentage,bottom_1,Tommy Chong,,conditioned,Tommy Chong,1,1,conditioned,Tommy Chong,1,1
+19,11,11,11,percentage,bottom_1,Bethany Mota,,conditioned,Bethany Mota,1,1,conditioned,Bethany Mota,1,1
+20,1,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+20,2,2,2,percentage,bottom_1,Redfoo,,conditioned,Redfoo,1,1,conditioned,Redfoo,1,1
+20,3,3,3,percentage,bottom_1,Charlotte McKinney,,conditioned,Charlotte McKinney,1,1,conditioned,Charlotte McKinney,1,1
+20,4,4,4,percentage,bottom_1,Michael Sam,,conditioned,Michael Sam,1,1,conditioned,Michael Sam,1,1
+20,5,5,5,percentage,bottom_1,Suzanne Somers,,conditioned,Suzanne Somers,1,1,conditioned,Suzanne Somers,1,1
+20,6,6,6,percentage,bottom_1,Patti LaBelle,,conditioned,Patti LaBelle,1,1,conditioned,Patti LaBelle,1,1
+20,7,7,7,percentage,bottom_1,Willow Shields,,conditioned,Willow Shields,1,1,conditioned,Willow Shields,1,1
+20,8,8,,percentage,,Chris Soules | Robert Herjavec,multiple_eliminations,prior_only,,,,prior_only,,,
+20,9,9,9,percentage,bottom_1,Nastia Liukin,,conditioned,Nastia Liukin,1,1,conditioned,Nastia Liukin,1,1
+20,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+21,1,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+21,2,2,,percentage,,Chaka Khan | Victor Espinoza,multiple_eliminations,prior_only,,,,prior_only,,,
+21,3,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+21,4,4,4,percentage,bottom_1,Gary Busey,,conditioned,Gary Busey,1,1,conditioned,Gary Busey,1,1
+21,5,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+21,6,6,6,percentage,bottom_1,Paula Deen,,conditioned,Paula Deen,1,1,conditioned,Paula Deen,1,1
+21,7,7,7,percentage,bottom_1,Hayes Grier,,conditioned,Hayes Grier,1,1,conditioned,Hayes Grier,1,1
+21,8,8,8,percentage,bottom_1,Andy Grammer,,conditioned,Andy Grammer,1,1,conditioned,Andy Grammer,1,1
+21,9,9,9,percentage,bottom_1,Alexa PenaVega,,conditioned,Alexa PenaVega,1,1,conditioned,Alexa PenaVega,1,1
+21,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+21,11,11,11,percentage,bottom_1,Carlos PenaVega,,conditioned,Carlos PenaVega,1,1,conditioned,Carlos PenaVega,1,1
+22,1,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+22,2,2,2,percentage,bottom_1,Geraldo Rivera,,conditioned,Geraldo Rivera,1,1,conditioned,Geraldo Rivera,1,1
+22,3,3,3,percentage,bottom_1,Mischa Barton,,conditioned,Mischa Barton,1,1,conditioned,Mischa Barton,1,1
+22,4,4,4,percentage,bottom_1,Marla Maples,,conditioned,Marla Maples,1,1,conditioned,Marla Maples,1,1
+22,5,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+22,6,6,6,percentage,bottom_1,Doug Flutie,,conditioned,Doug Flutie,1,1,conditioned,Doug Flutie,1,1
+22,7,7,,percentage,,Kim Fields | Von Miller,multiple_eliminations,prior_only,,,,prior_only,,,
+22,8,8,8,percentage,bottom_1,Jodie Sweetin,,conditioned,Jodie Sweetin,1,1,conditioned,Jodie Sweetin,1,1
+22,9,9,,percentage,,Antonio Brown | Wanya Morris,multiple_eliminations,prior_only,,,,prior_only,,,
+22,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+23,1,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+23,2,2,2,percentage,bottom_1,Jake T. Austin,,conditioned,Jake T. Austin,1,1,conditioned,Jake T. Austin,1,1
+23,3,3,3,percentage,bottom_1,Rick Perry,,conditioned,Rick Perry,1,1,conditioned,Rick Perry,1,1
+23,4,4,,percentage,,Babyface | Vanilla Ice,multiple_eliminations,prior_only,,,,prior_only,,,
+23,5,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+23,6,6,6,percentage,bottom_1,Amber Rose,,conditioned,Amber Rose,1,1,conditioned,Amber Rose,1,1
+23,7,7,7,percentage,bottom_1,Maureen McCormick,,conditioned,Maureen McCormick,1,1,conditioned,Maureen McCormick,1,1
+23,8,8,8,percentage,bottom_1,Ryan Lochte,,conditioned,Ryan Lochte,1,1,conditioned,Ryan Lochte,1,1
+23,9,9,9,percentage,bottom_1,Marilu Henner,,conditioned,Marilu Henner,1,1,conditioned,Marilu Henner,1,1
+23,10,10,10,percentage,bottom_1,Terra Jole,,conditioned,Terra Jole,1,1,conditioned,Terra Jole,1,1
+23,11,11,11,percentage,bottom_1,Jana Kramer,,conditioned,Jana Kramer,1,1,conditioned,Jana Kramer,1,1
+24,1,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+24,2,2,2,percentage,bottom_1,Chris Kattan,,conditioned,Chris Kattan,1,1,conditioned,Chris Kattan,1,1
+24,3,3,3,percentage,bottom_1,Charo,,conditioned,Charo,1,1,conditioned,Charo,1,1
+24,4,4,4,percentage,bottom_1,Mr. T,,conditioned,Mr. T,1,1,conditioned,Mr. T,1,1
+24,5,5,5,percentage,bottom_1,Erika Jayne,,conditioned,Erika Jayne,1,1,conditioned,Erika Jayne,1,1
+24,6,6,6,percentage,bottom_1,Heather Morris,,conditioned,Heather Morris,1,1,conditioned,Heather Morris,1,1
+24,7,7,,percentage,,Nancy Kerrigan | Nick Viall,multiple_eliminations,prior_only,,,,prior_only,,,
+24,8,8,8,percentage,bottom_1,Bonner Bolton,,conditioned,Bonner Bolton,1,1,conditioned,Bonner Bolton,1,1
+24,9,9,9,percentage,bottom_1,Simone Biles,,conditioned,Simone Biles,1,1,conditioned,Simone Biles,1,1
+24,10,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+25,1,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+25,2,2,,percentage,,Barbara Corcoran | Debbie Gibson,multiple_eliminations,prior_only,,,,prior_only,,,
+25,3,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+25,4,4,4,percentage,bottom_1,Derek Fisher,,conditioned,Derek Fisher,1,1,conditioned,Derek Fisher,1,1
+25,5,5,5,percentage,bottom_1,Sasha Pieterse,,conditioned,Sasha Pieterse,1,1,conditioned,Sasha Pieterse,1,1
+25,6,6,6,percentage,bottom_1,Nick Lachey,,conditioned,Nick Lachey,1,1,conditioned,Nick Lachey,1,1
+25,7,7,,percentage,,Nikki Bella | Vanessa Lachey,multiple_eliminations,prior_only,,,,prior_only,,,
+25,8,8,8,percentage,bottom_1,Terrell Owens,,conditioned,Terrell Owens,1,1,conditioned,Terrell Owens,1,1
+25,9,9,9,percentage,bottom_1,Victoria Arlen,,conditioned,Victoria Arlen,1,1,conditioned,Victoria Arlen,1,1
+25,10,10,10,percentage,bottom_1,Drew Scott,,conditioned,Drew Scott,1,1,conditioned,Drew Scott,1,1
+26,1,1,1,percentage,bottom_2,Jamie Anderson | Johnny Damon,,conditioned,Johnny Damon | Jamie Anderson,1,1,conditioned,Johnny Damon | Jamie Anderson,1,1
+26,2,2,,percentage,,Arike Ogunbowale | Kareem Abdul-Jabbar,mixed_vote_windows,prior_only,,,,prior_only,,,
+26,3,3,,percentage,,Chris Mazdzer | Jennie Finch Daigle | Mirai Nagasu,multiple_eliminations,prior_only,,,,prior_only,,,
+26,4,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+27,1,1,,percentage,,Nikki Glaser,two_nights,prior_only,,,,prior_only,,,
+27,2,2,2,percentage,bottom_1,Danelle Umstead,,conditioned,Danelle Umstead,1,1,conditioned,Danelle Umstead,1,1
+27,3,3,3,percentage,bottom_1,Nancy McKeon,,conditioned,Nancy McKeon,1,1,conditioned,Nancy McKeon,1,1
+27,4,4,4,percentage,bottom_1,Tinashe,,conditioned,Tinashe,1,1,conditioned,Tinashe,1,1
+27,5,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+27,6,6,6,percentage,bottom_1,Mary Lou Retton,,conditioned,Mary Lou Retton,1,1,conditioned,Mary Lou Retton,1,1
+27,7,7,,percentage,,DeMarcus Ware | John Schneider,multiple_eliminations,prior_only,,,,prior_only,,,
+27,8,8,,percentage,,Joe Amabile | Juan Pablo Di Pace,multiple_eliminations,prior_only,,,,prior_only,,,
+27,9,,,percentage,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+28,1,,,rank,,,no_vote,no_vote,,,,no_vote,,,
+28,2,2,1+2,rank,judges_save,Mary Wilson,,conditioned,Mary Wilson | James Van Der Beek,1,1,conditioned,Mary Wilson | Kate Flannery,1,1
+28,3,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+28,4,4,4,rank,judges_save,Lamar Odom,,conditioned,Lamar Odom | Kel Mitchell,1,1,conditioned,Lamar Odom | Ally Brooke,1,1
+28,5,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+28,6,6,6,rank,judges_save,Sailor Brinkley-Cook,,conditioned,Sean Spicer | Sailor Brinkley-Cook,1,1,conditioned,Sailor Brinkley-Cook | Lauren Alaina,1,1
+28,7,7,7,rank,judges_save,Karamo Brown,,conditioned,Karamo Brown | Kate Flannery,1,1,conditioned,Karamo Brown | Kel Mitchell,1,1
+28,8,8,8,rank,judges_save,Kate Flannery,,conditioned,Kate Flannery | Lauren Alaina,1,1,conditioned,Kate Flannery | Kel Mitchell,1,1
+28,9,9,9,rank,judges_save,Sean Spicer,,conditioned,Sean Spicer | Kel Mitchell,1,1,conditioned,Sean Spicer | Ally Brooke,1,1
+28,10,10,10,rank,judges_save,James Van Der Beek,,conditioned,James Van Der Beek | Ally Brooke,1,1,conditioned,James Van Der Beek | Ally Brooke,1,1
+28,11,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+29,1,,,rank,,,no_vote,no_vote,,,,no_vote,,,
+29,2,2,1+2,rank,judges_save,Charles Oakley,,conditioned,Charles Oakley | Nev Schulman,1,1,conditioned,Charles Oakley | Johnny Weir,1,1
+29,3,3,3,rank,judges_save,Carole Baskin,,conditioned,Carole Baskin | Jeannie Mai,1,1,conditioned,Carole Baskin | Veron Davis,1,1
+29,4,4,4,rank,judges_save,Anne Heche,,conditioned,Anne Heche | Justina Machado,1,1,conditioned,Anne Heche | Johnny Weir,1,1
+29,5,5,5,rank,judges_save,Jesse Metcalfe,,conditioned,Jesse Metcalfe | Nev Schulman,1,1,conditioned,Jesse Metcalfe | Kaitlyn Bristowe,1,1
+29,6,6,6,rank,judges_save,Veron Davis,,conditioned,Veron Davis | Skai Jackson,1,1,conditioned,Veron Davis | Nelly,1,1
+29,7,7,7,rank,judges_save,Monica Aldama,,conditioned,Monica Aldama | Nev Schulman,1,1,conditioned,Monica Aldama | Nev Schulman,1,1
+29,8,8,8,rank,judges_save,Chrishell Stause,,conditioned,Chrishell Stause | AJ McLean,1,1,conditioned,Chrishell Stause | Skai Jackson,1,1
+29,9,9,9,rank,judges_save,AJ McLean,,conditioned,AJ McLean | Nelly,1,1,conditioned,AJ McLean | Justina Machado,1,1
+29,10,10,,rank,,Johnny Weir | Skai Jackson,multiple_eliminations,prior_only,,,,prior_only,,,
+29,11,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+30,1,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+30,2,2,,rank,,Martin Kove,pooled_votes,prior_only,,,,prior_only,,,
+30,3,3,3,rank,judges_save,Christine Chiu,,conditioned,Christine Chiu | Melora Hardin,1,1,conditioned,Christine Chiu | Kenya Moore,1,1
+30,4,4,,rank,,Brian Austin Green | Matt James,multiple_eliminations,prior_only,,,,prior_only,,,
+30,5,5,5,rank,judges_save,Melanie C,,conditioned,Melanie C | Olivia Jade,1,1,conditioned,Melanie C | Amanda Kloots,1,1
+30,6,6,6,rank,judges_save,Kenya Moore,,conditioned,Kenya Moore | Jimmie Allen,1,1,conditioned,Kenya Moore | JoJo Siwa,1,1
+30,7,7,7,rank,judges_save,"Mike ""The Miz"" Mizanin",,conditioned,"Mike ""The Miz"" Mizanin | Olivia Jade",1,1,conditioned,"Mike ""The Miz"" Mizanin | Olivia Jade",1,1
+30,8,8,,rank,,Jimmie Allen | Olivia Jade,multiple_eliminations,prior_only,,,,prior_only,,,
+30,9,9,,rank,,Melora Hardin | Suni Lee,multiple_eliminations,prior_only,,,,prior_only,,,
+30,10,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+31,1,1,1,rank,judges_save,Jason Lewis,,conditioned,Jason Lewis | Selma Blair,1,1,conditioned,Jason Lewis | Daniel Durant,1,1
+31,2,2,2,rank,judges_save,Teresa Giudice,,conditioned,Teresa Giudice | Shangela,1,1,conditioned,Teresa Giudice | Daniel Durant,1,1
+31,3,3,3,rank,judges_save,Cheryl Ladd,,conditioned,Cheryl Ladd | Daniel Durant,1,1,conditioned,Cheryl Ladd | Heidi D'Amelio,1,1
+31,4,4,4,rank,judges_save,Sam Champion,,conditioned,Sam Champion | Heidi D'Amelio,1,1,conditioned,Sam Champion | Jordin Sparks,1,1
+31,5,5,5,rank,judges_save,Joseph Baena,,conditioned,Joseph Baena | Gabby Windey,1,1,conditioned,Joseph Baena | Jordin Sparks,1,1
+31,6,6,6,rank,judges_save,Jessie James Decker,,conditioned,Jessie James Decker | Vinny Guadagnino,1,1,conditioned,Jessie James Decker | Daniel Durant,1,1
+31,7,7,7,rank,judges_save,Jordin Sparks,,conditioned,Jordin Sparks | Vinny Guadagnino,1,1,conditioned,Jordin Sparks | Gabby Windey,1,1
+31,8,8,,rank,,Heidi D'Amelio | Vinny Guadagnino,multiple_eliminations,prior_only,,,,prior_only,,,
+31,9,9,,rank,,Daniel Durant | Trevor Donovan,multiple_eliminations,prior_only,,,,prior_only,,,
+31,10,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+32,1,1,1,rank,bottom_1,Matt Walsh,,conditioned,Matt Walsh,1,1,conditioned,Matt Walsh,1,1
+32,2,2,2,rank,bottom_1,Jamie Lynn Spears,,conditioned,Jamie Lynn Spears,1,1,conditioned,Jamie Lynn Spears,1,1
+32,3,3,3,rank,bottom_1,Tyson Beckford,,conditioned,Tyson Beckford,1,1,conditioned,Tyson Beckford,1,1
+32,4,4,4,rank,bottom_1,Adrian Peterson,,conditioned,Adrian Peterson,1,1,conditioned,Adrian Peterson,1,1
+32,5,5,5,rank,bottom_1,Mira Sorvino,,conditioned,Mira Sorvino,1,1,conditioned,Mira Sorvino,1,1
+32,6,6,6,rank,bottom_1,Mauricio Umansky,,conditioned,Mauricio Umansky,1,1,conditioned,Mauricio Umansky,1,1
+32,7,7,7,rank,bottom_1,Lele Pons,,conditioned,Lele Pons,1,1,conditioned,Lele Pons,1,1
+32,8,8,8,rank,bottom_1,Barry Williams,,conditioned,Barry Williams,1,1,conditioned,Barry Williams,1,1
+32,9,9,9,rank,bottom_1,Harry Jowsey,,conditioned,Harry Jowsey,1,1,conditioned,Harry Jowsey,1,1
+32,10,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+32,11,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+33,1,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+33,2,2,,rank,,Anna Delvey | Tori Spelling,pooled_votes,prior_only,,,,prior_only,,,
+33,3,3,,rank,,Eric Roberts | Reginald VelJohnson,multiple_eliminations,prior_only,,,,prior_only,,,
+33,4,4,4,rank,bottom_1,Brooks Nader,,conditioned,Brooks Nader,1,1,conditioned,Brooks Nader,1,1
+33,5,5,5,rank,bottom_1,Phaedra Parks,,conditioned,Phaedra Parks,1,1,conditioned,Phaedra Parks,1,1
+33,6,6,6,rank,bottom_1,Jenn Tran,,conditioned,Jenn Tran,1,1,conditioned,Jenn Tran,1,1
+33,7,7,7,rank,bottom_1,Dwight Howard ,,conditioned,Dwight Howard ,1,1,conditioned,Dwight Howard ,1,1
+33,8,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+33,9,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+34,1,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+34,2,2,,rank,,Baron Davis | Corey Feldman,pooled_votes,prior_only,,,,prior_only,,,
+34,3,3,3,rank,bottom_1,Lauren Jauregui,,conditioned,Lauren Jauregui,1,1,conditioned,Lauren Jauregui,1,1
+34,4,4,4,rank,bottom_1,Hilaria Baldwin,,conditioned,Hilaria Baldwin,1,1,conditioned,Hilaria Baldwin,1,1
+34,5,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
+34,6,6,6,rank,bottom_1,Scott Hoying,,conditioned,Scott Hoying,1,1,conditioned,Scott Hoying,1,1
+34,7,7,7,rank,bottom_1,Jen Affleck,,conditioned,Jen Affleck,1,1,conditioned,Jen Affleck,1,1
+34,8,8,8,rank,bottom_1,Danielle Fishel,,conditioned,Danielle Fishel,1,1,conditioned,Danielle Fishel,1,1
+34,9,9,9,rank,bottom_1,Andy Richter,,conditioned,Andy Richter,1,1,conditioned,Andy Richter,1,1
+34,10,10,10,rank,bottom_1,Whitney Leavitt,,conditioned,Whitney Leavitt,1,1,conditioned,Whitney Leavitt,1,1
+34,11,,,rank,,,no_elimination_constraint,prior_only,,,,prior_only,,,
